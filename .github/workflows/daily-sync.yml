@@ -1,0 +1,50 @@
+name: Daily Benchmark Sync
+
+on:
+  schedule:
+    # Run daily at 01:15 UTC (09:15 CST) to avoid top-of-hour queue spikes
+    - cron: '15 1 * * *'
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: 'Optional override URL for benchmark-summary.json'
+        required: false
+        default: 'https://www.aiapipk.com/data/benchmark-summary.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-benchmark-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch latest snapshot & regenerate READMEs
+        env:
+          BENCHMARK_URL: ${{ github.event.inputs.source_url || 'https://www.aiapipk.com/data/benchmark-summary.json' }}
+        run: node scripts/update-readme.mjs
+
+      - name: Commit & push if snapshot or README changed
+        run: |
+          if [ -z "$(git status --porcelain data/snapshot.json README.md README_EN.md)" ]; then
+            echo "No changes detected; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          SYNC_DATE="$(date -u +%Y-%m-%d)"
+          git add data/snapshot.json README.md README_EN.md
+          git commit -m "chore(data): sync AIAPIPK benchmark snapshot (${SYNC_DATE})"
+          git push

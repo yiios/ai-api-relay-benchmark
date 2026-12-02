@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-02T01:15:00.000Z",
+  "source": {
+    "name": "AIAPIPK 中转站竞技场",
+    "nameEn": "AIAPIPK LLM API Relay Benchmark",
+    "url": "https://www.aiapipk.com/",
+    "directoryUrl": "https://www.aiapipk.com/directory/",
+    "detectUrl": "https://www.aiapipk.com/detect/",
+    "changesUrl": "https://www.aiapipk.com/changes/",
+    "feedUrl": "https://www.aiapipk.com/feed.xml",
+    "methodologyUrl": "https://www.aiapipk.com/about/"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Data by AIAPIPK (https://www.aiapipk.com/), licensed under CC BY 4.0.",
+    "attributionZh": "数据来源：AIAPIPK 中转站竞技场（https://www.aiapipk.com/），采用 CC-BY-4.0 协议开放。"
+  },
+  "stats": {
+    "totalProviders": 412,
+    "onlineProviders": 334,
+    "degradedProviders": 21,
+    "offlineProviders": 57,
+    "withAutoPricing": 248,
+    "withKnownRate": 196,
+    "activeProbeTargets": 64,
+    "activeProbeSites": 28,
+    "fingerprintBankModels": 38,
+    "pricingChanges7d": {
+      "trackedSites": 248,
+      "trackedGroups": 615,
+      "hikes7d": 14,
+      "drops7d": 29,
+      "additions7d": 83,
+      "removals7d": 11
+    }
+  },
+  "topSites": [
+    {
+      "rank": 1,
+      "domain": "sample-alpha-relay.example",
+      "name": "Sample Alpha Relay (示例数据)",
+      "siteUrl": "https://www.aiapipk.com/site/sample-alpha-relay.example/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/sample-alpha-relay.example.svg",
+      "status": "online",
+      "latencyMs": 118,
+      "panelType": "newapi",
+      "rateTier": "L1_curated",
+      "rateTierLabel": "已核验",
+      "rmbPerUsd": 1.0,
+      "hasAutoPricing": true,
+      "autoModelCount": 124,
+      "keyVerified": true,
+      "tags": ["Claude", "OpenAI / GPT", "Gemini"],
+      "frontier": {
+        "primaryModel": "claude-sonnet-4-6",
+        "discountFold": 2.5,
+        "officialMultiplier": 0.25,
+        "officialMultiplierText": "0.25x",
+        "familyHighlights": [
+          { "family": "claude", "modelLabel": "claude-sonnet-4-6", "officialMultiplier": 0.25, "discountFold": 2.5 },
+          { "family": "gpt", "modelLabel": "gpt-5.4", "officialMultiplier": 0.3, "discountFold": 3.0 },
+          { "family": "gemini", "modelLabel": "gemini-2.5-pro", "officialMultiplier": 0.2, "discountFold": 2.0 }
+        ]
+      },
+      "probe": {
+        "activeModels": 4,
+        "availability24h": 99.8,
+        "avgTtftMs": 760,
+        "avgTps": 71.4,
+        "bestVerdict": "recommended",
+        "bestVerdictLabel": "推荐可用"
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "sample-beta-sub.example",
+      "name": "Sample Beta Sub2API (示例数据)",
+      "siteUrl": "https://www.aiapipk.com/site/sample-beta-sub.example/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/sample-beta-sub.example.svg",
+      "status": "online",
+      "latencyMs": 165,
+      "panelType": "sub2api",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长提报",
+      "rmbPerUsd": 1.5,
+      "hasAutoPricing": true,
+      "autoModelCount": 68,
+      "keyVerified": true,
+      "tags": ["Claude", "Codex"],
+      "frontier": {
+        "primaryModel": "claude-opus-4-6",
+        "discountFold": 4.2,
+        "officialMultiplier": 0.42,
+        "officialMultiplierText": "0.42x",
+        "familyHighlights": [
+          { "family": "claude", "modelLabel": "claude-opus-4-6", "officialMultiplier": 0.42, "discountFold": 4.2 },
+          { "family": "gpt", "modelLabel": "gpt-5", "officialMultiplier": 0.35, "discountFold": 3.5 }
+        ]
+      },
+      "probe": {
+        "activeModels": 2,
+        "availability24h": 98.4,
+        "avgTtftMs": 890,
+        "avgTps": 63.2,
+        "bestVerdict": "recommended",
+        "bestVerdictLabel": "推荐可用"
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "sample-gamma-gw.example",
+      "name": "Sample Gamma Gateway (示例数据)",
+      "siteUrl": "https://www.aiapipk.com/site/sample-gamma-gw.example/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/sample-gamma-gw.example.svg",
+      "status": "degraded",
+      "latencyMs": 480,
+      "panelType": null,
+      "rateTier": "L3_status_api",
+      "rateTierLabel": "自动解析",
+      "rmbPerUsd": null,
+      "hasAutoPricing": true,
+      "autoModelCount": 92,
+      "keyVerified": false,
+      "tags": ["DeepSeek", "OpenAI / GPT"],
+      "frontier": {
+        "primaryModel": "deepseek-chat",
+        "discountFold": 10.0,
+        "officialMultiplier": 1.0,
+        "officialMultiplierText": "1.00x",
+        "familyHighlights": [
+          { "family": "deepseek", "modelLabel": "deepseek-chat", "officialMultiplier": 1.0, "discountFold": 10.0 }
+        ]
+      },
+      "probe": null
+    }
+  ],
+  "recentChanges": [
+    {
+      "id": 101,
+      "detectedAt": "2026-12-01T18:00:00.000Z",
+      "domain": "sample-alpha-relay.example",
+      "siteUrl": "https://www.aiapipk.com/site/sample-alpha-relay.example/",
+      "groupName": "default",
+      "modelName": "claude-sonnet-4-6",
+      "eventType": "group_ratio_down",
+      "eventTypeLabel": "倍率下调",
+      "oldValue": "1.0",
+      "newValue": "0.8",
+      "deltaPct": -20
+    },
+    {
+      "id": 102,
+      "detectedAt": "2026-12-01T15:00:00.000Z",
+      "domain": "sample-beta-sub.example",
+      "siteUrl": "https://www.aiapipk.com/site/sample-beta-sub.example/",
+      "groupName": "codex",
+      "modelName": "gpt-5.4",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "",
+      "newValue": "0.35x",
+      "deltaPct": null
+    }
+  ]
+}
