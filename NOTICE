@@ -1,0 +1,29 @@
+Dual License & Data Attribution Notice
+
+ai-api-relay-benchmark
+Copyright (c) 2026 AIAPIPK (https://www.aiapipk.com/) / yiios
+
+This repository uses a dual license structure so both the automation scripts
+and the daily benchmark datasets can be reused clearly and safely.
+
+1. Code License — MIT License
+Applies to all source code, scripts, workflows, and tests in this repository
+(scripts/, .github/, test/, package.json). See LICENSE for the full MIT License
+text.
+
+2. Dataset & Leaderboard License — Creative Commons Attribution 4.0 International (CC BY 4.0)
+Applies to all benchmark snapshots, price-change logs, and generated
+leaderboard tables (data/snapshot.json, data/snapshot.example.json,
+README.md, README_EN.md).
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.
+
+Required Attribution
+
+When republishing, transforming, or embedding the dataset or derived rankings
+in articles, tools, browser extensions, or websites, please include a visible
+link attributing the data source:
+
+- English: Data by AIAPIPK LLM API Relay Benchmark (https://www.aiapipk.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- 中文: 数据来源：AIAPIPK 中转站竞技场（https://www.aiapipk.com/），采用 CC-BY-4.0（https://creativecommons.org/licenses/by/4.0/）协议开放。

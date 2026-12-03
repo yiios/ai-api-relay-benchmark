@@ -151,5 +151,5 @@ node scripts/update-readme.mjs
 ## 开源协议与署名要求
 
 - **脚本与工作流代码**：[MIT License](./LICENSE)
-- **数据集与榜单内容**：[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — 数据来源：AIAPIPK 中转站竞技场（https://www.aiapipk.com/），采用 CC-BY-4.0 协议开放，引用或二次分发请保留出处链接。
+- **数据集与榜单内容**：[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)（详见 [NOTICE](./NOTICE)） — 数据来源：AIAPIPK 中转站竞技场（https://www.aiapipk.com/），采用 CC-BY-4.0 协议开放，引用或二次分发请保留出处链接。
 - **免责声明**：本榜单仅反映自动化抓取与探针在采样时刻的客观观测指标，不构成任何充值或商业背书建议。请务必使用小额测试 Key 自行复核。

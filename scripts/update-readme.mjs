@@ -385,7 +385,7 @@ export function renderReadmeZh(snapshot) {
     '## 开源协议与署名要求',
     '',
     '- **脚本与工作流代码**：[MIT License](./LICENSE)',
-    `- **数据集与榜单内容**：[${lic.spdx || 'CC-BY-4.0'}](${lic.url || 'https://creativecommons.org/licenses/by/4.0/'}) — ${escapeMd(lic.attributionZh || '数据来源：AIAPIPK 中转站竞技场（https://www.aiapipk.com/），采用 CC-BY-4.0 协议开放。')}`,
+    `- **数据集与榜单内容**：[${lic.spdx || 'CC-BY-4.0'}](${lic.url || 'https://creativecommons.org/licenses/by/4.0/'})（详见 [NOTICE](./NOTICE)） — ${escapeMd(lic.attributionZh || '数据来源：AIAPIPK 中转站竞技场（https://www.aiapipk.com/），采用 CC-BY-4.0 协议开放。')}`,
     '- **免责声明**：本榜单仅反映自动化抓取与探针在采样时刻的客观观测指标，不构成任何充值或商业背书建议。请务必使用小额测试 Key 自行复核。',
     ''
   );
@@ -496,7 +496,7 @@ export function renderReadmeEn(snapshot) {
     `- **RSS 2.0 Feed**: \`${feedUrl}\``,
     `- **Methodology**: [${aboutUrl}](${aboutUrl})`,
     '- **Code**: [MIT License](./LICENSE)',
-    `- **Dataset**: [${lic.spdx || 'CC-BY-4.0'}](${lic.url || 'https://creativecommons.org/licenses/by/4.0/'}) — ${escapeMd(lic.attribution || 'Data by AIAPIPK (https://www.aiapipk.com/), licensed under CC BY 4.0.')}`,
+    `- **Dataset**: [${lic.spdx || 'CC-BY-4.0'}](${lic.url || 'https://creativecommons.org/licenses/by/4.0/'}) (see [NOTICE](./NOTICE)) — ${escapeMd(lic.attribution || 'Data by AIAPIPK (https://www.aiapipk.com/), licensed under CC BY 4.0.')}`,
     ''
   );
 

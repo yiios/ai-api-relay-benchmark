@@ -89,4 +89,4 @@ LLM_API_KEY="sk-your-temp-test-key" npx llm-api-purity-check \
 - **RSS 2.0 Feed**: `https://www.aiapipk.com/feed.xml`
 - **Methodology**: [https://www.aiapipk.com/about/](https://www.aiapipk.com/about/)
 - **Code**: [MIT License](./LICENSE)
-- **Dataset**: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — Data by AIAPIPK (https://www.aiapipk.com/), licensed under CC BY 4.0. Please retain attribution link when republishing.
+- **Dataset**: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) (see [NOTICE](./NOTICE)) — Data by AIAPIPK (https://www.aiapipk.com/), licensed under CC BY 4.0. Please retain attribution link when republishing.
