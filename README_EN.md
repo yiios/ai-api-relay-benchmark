@@ -1,21 +1,21 @@
 # AI API Relay Benchmark & Open Dataset (Daily Auto-Sync)
 
-[![Auto Sync](https://img.shields.io/badge/Synced-2026--12--05-2563eb.svg)](https://www.aiapipk.com/)
+[![Auto Sync](https://img.shields.io/badge/Synced-2026--12--06-2563eb.svg)](https://www.aiapipk.com/)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-16a34a.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](./LICENSE)
 
 [中文完整主榜 (README.md)](./README.md) | [Live Arena](https://www.aiapipk.com/) | [400+ Provider Directory](https://www.aiapipk.com/directory/) | [Online Purity & Injection Verifier](https://www.aiapipk.com/detect/) | [Price Change Radar](https://www.aiapipk.com/changes/) | [RSS Feed](https://www.aiapipk.com/feed.xml)
 
 > Daily automated snapshot of third-party LLM API relays (Claude, OpenAI GPT, Gemini, DeepSeek) synced from **[AIAPIPK LLM API Relay Benchmark](https://www.aiapipk.com/)** (`/data/benchmark-summary.json`). Tracks liveness, real official-price multipliers (`1.00x` = official list price), active probe availability/TTFT/TPS, and confirmed 7-day pricing & model changes.
-> **Last synced**: `2026-12-05 08:45 UTC` · **Schema**: `v1.0` · **Zero affiliate kickbacks**.
+> **Last synced**: `2026-12-06 08:21 UTC` · **Schema**: `v1.0` · **Zero affiliate kickbacks**.
 
 ## Network Snapshot
 
-- **Tracked Providers**: **412** (335 online · 3 degraded · 74 offline)
-- **Auto-Pricing Coverage**: **199** providers crawled every 3 hours (117 with known recharge rate)
-- **Active Probes**: **17** providers / **24** active model probes
+- **Tracked Providers**: **432** (351 online · 3 degraded · 78 offline)
+- **Auto-Pricing Coverage**: **206** providers crawled every 3 hours (151 with known recharge rate)
+- **Active Probes**: **18** providers / **27** active model probes
 - **Anti-Spoofing Bank**: **54** reference models across 7 families ([online verifier](https://www.aiapipk.com/detect/))
-- **7-Day Confirmed Changes**: 120 hikes · 178 cuts · 1415 new models · 677 removals ([full timeline](https://www.aiapipk.com/changes/))
+- **7-Day Confirmed Changes**: 120 hikes · 178 cuts · 1257 new models · 706 removals ([full timeline](https://www.aiapipk.com/changes/))
 
 ## Top 30 Active & Transparent Relay Providers
 
@@ -23,53 +23,53 @@
 
 | # | Provider Archive | Status / Latency | Recharge Rate | Official Multiplier | Active Probe | Auto Models | Panel & Tags |
 | :---: | :--- | :---: | :---: | :--- | :--- | :---: | :--- |
-| 1 | [**清风阁API**](https://www.aiapipk.com/site/qfgapi.com/) | 🟢 2564ms | ¥1.0/$ (Submitted) | **0.10x** `Claude Opus 5.5`<br/><sub>DeepSeek 0.31x / Grok 0.02x / Qwen 0.11x</sub> | **Recommended**<br/><sub>100.0% · TTFT 14268ms · 47.2 tok/s</sub> | 87 | `newapi` · 支持发票 · DeepSeek · Gemini |
-| 2 | [**FlyRouter**](https://www.aiapipk.com/site/flyrouter.ai/) | 🟢 4493ms | ¥6.80/$ (Submitted) | **0.21x** `Claude Opus 5.5`<br/><sub>Claude 0.31x / GPT 0.25x / Gemini 0.31x</sub> | **Recommended**<br/><sub>100.0% · TTFT 5380ms · 48.6 tok/s</sub> | 62 | `newapi` · Claude · OpenAI / GPT · Gemini |
-| 3 | [**WIDO**](https://www.aiapipk.com/site/weifengyun.xyz/) | 🟢 1691ms | ¥1.0/$ (Submitted) | **0.01x** `Claude Opus 5.5`<br/><sub>Claude 0.01x / GPT <0.01x</sub> | **Recommended**<br/><sub>100.0% · TTFT 15420ms · 49.8 tok/s</sub> | 27 | `sub2api` · OpenAI / GPT · Claude · 按量计费 |
-| 4 | [**Fuel API**](https://www.aiapipk.com/site/fuelapi.top/) | 🟢 2116ms | ¥1.0/$ (Submitted) | — | **Recommended**<br/><sub>98.6% · TTFT 7601ms · 74.5 tok/s</sub> | 38 | `newapi` · Claude · OpenAI / GPT · Gemini |
-| 5 | [**nekocode**](https://www.aiapipk.com/site/nekocode.io/) | 🟢 2942ms | ¥1.0/$ (Submitted) | **<0.01x** `Claude Opus 5.5`<br/><sub>Claude 0.05x / GPT <0.01x / Gemini 0.06x</sub> | **Recommended**<br/><sub>95.7% · TTFT 10764ms · 76.5 tok/s</sub> | 46 | `sub2api` · Claude · OpenAI / GPT · Gemini |
-| 6 | [**吨吨Token**](https://www.aiapipk.com/site/dunduntoken.com/) | 🟢 2706ms | ¥1.0/$ (Submitted) | — | **Fluctuating**<br/><sub>91.3% · TTFT 6216ms · 49.8 tok/s</sub> | 114 | `newapi` · Claude · OpenAI / GPT · Gemini |
-| 7 | [**灵渠 AI 网关**](https://www.aiapipk.com/site/lingqu.io/) | 🟢 3270ms | ¥6.68/$ (Submitted) | — | **Recommended**<br/><sub>97.5% · TTFT 2047ms · 86.7 tok/s</sub> | — | `custom` · Claude · OpenAI / GPT · Gemini |
-| 8 | [**AiCode**](https://www.aiapipk.com/site/aicod.uk/) | 🟢 4360ms | ¥1.0/$ (Submitted) | — | **Fluctuating**<br/><sub>90.0% · TTFT 14866ms · 54.3 tok/s</sub> | — | `sub2api` · OpenAI / GPT · Gemini · DeepSeek |
-| 9 | [**LAYSO AI**](https://www.aiapipk.com/site/layso.ai/) | 🟢 1455ms | ¥1.0/$ (Submitted) | **0.05x** `Claude Opus 5.5`<br/><sub>Claude 0.05x / GPT <0.01x / Gemini 0.01x</sub> | **Suspect Downgrade**<br/><sub>95.7% · TTFT 4233ms · 284.5 tok/s</sub> | 140 | `newapi` · 编程专线 · 多模态 · 按量计费 |
-| 10 | [**天下一家大爱盟**](https://www.aiapipk.com/site/daaiapi.com/) | 🟢 1764ms | ¥1.0/$ (Submitted) | **0.05x** `Claude Opus 5.5`<br/><sub>Claude 0.05x / GPT <0.01x / Gemini 0.04x</sub> | **Suspect Downgrade**<br/><sub>91.3% · TTFT 7864ms · 51.2 tok/s</sub> | 71 | `sub2api` · OpenAI / GPT · DeepSeek · Grok |
-| 11 | [**百川汇智**](https://www.aiapipk.com/site/rivernexus.vip/) | 🟢 1730ms | ¥1.0/$ (Submitted) | **0.03x** `Claude Opus 5.5`<br/><sub>Claude 0.03x / GPT <0.01x / Gemini 0.04x</sub> | 🔑 Key Verified | 53 | `newapi` · OpenAI / GPT · 多模态 · 国产模型 |
-| 12 | [**SKY小站**](https://www.aiapipk.com/site/api.skyapi.asia/) | 🟢 2887ms | ¥7.0/$ (Submitted) | **0.02x** `GPT-6.2 Astra`<br/><sub>GPT 0.02x / Grok 0.01x</sub> | 🔑 Key Verified | 44 | `newapi` · Claude · OpenAI / GPT · DeepSeek |
-| 13 | [**NeonFluxai**](https://www.aiapipk.com/site/neonfluxai.com/) | 🟢 2337ms | ¥1.0/$ (Submitted) | **0.04x** `DeepSeek-V4.1-Flash`<br/><sub>DeepSeek 0.04x / GLM 0.13x / Kimi 0.09x</sub> | **Suspect Downgrade**<br/><sub>91.3% · TTFT 3971ms · 135.5 tok/s</sub> | 8 | `newapi` · DeepSeek · 国产模型 · 按量计费 |
-| 14 | [**1key**](https://www.aiapipk.com/site/1key.my/) | 🟢 7589ms | ¥1.0/$ (Submitted) | **0.14x** `智谱 GLM-5.3`<br/><sub>Qwen 0.30x</sub> | 🔑 Key Verified | 26 | `newapi` · DeepSeek · OpenAI / GPT · 国产模型 |
-| 15 | [**星瑶**](https://www.aiapipk.com/site/xingyaoai.xyz/) | 🟢 3204ms | ¥0.05/$ (Submitted) | **0.02x** `GPT-6.2 Astra`<br/><sub>GPT 0.02x</sub> | 🔑 Key Verified | 15 | `sub2api` · OpenAI / GPT · 多模态 · 按量计费 |
-| 16 | [**darkin**](https://www.aiapipk.com/site/darkin.ai/) | 🟢 2011ms | ¥6.67/$ (Submitted) | **0.85x** `DeepSeek-V4.1-Flash`<br/><sub>DeepSeek 0.85x</sub> | 🔑 Key Verified | 4 | `newapi` · 国产模型 · DeepSeek · 按量计费 |
-| 17 | [**ArcAi**](https://www.aiapipk.com/site/arcaiapi.com/) | 🟢 2435ms | ¥1.0/$ (Submitted) | **<0.01x** `Claude Opus 5.5`<br/><sub>Claude 0.04x / GPT <0.01x / Gemini 0.10x</sub> | 🔑 Key Verified | 123 | `sub2api` · OpenAI / GPT · Claude · DeepSeek |
-| 18 | [**LittleTreeAI**](https://www.aiapipk.com/site/lt-api.site/) | 🟢 2261ms | ¥1.0/$ (Submitted) | — | 🔑 Key Verified | 81 | `newapi` · OpenAI / GPT · DeepSeek · 编程专线 |
-| 19 | [**Woof API**](https://www.aiapipk.com/site/woofapi.com/) | 🟢 3022ms | ¥1.0/$ (Submitted) | — | 🔑 Key Verified | 97 | `newapi` · Claude · OpenAI / GPT · Gemini |
-| 20 | [**RunAPI**](https://www.aiapipk.com/site/runapi.co/) | 🟢 1479ms | ¥6.75/$ (Auto-parsed) | **0.12x** `Claude Opus 5.5`<br/><sub>Claude 0.12x / GPT 0.04x / Gemini 0.21x</sub> | — | 208 | `newapi` · OpenAI / GPT · 多模态 · 国产模型 |
-| 21 | [**心流api**](https://www.aiapipk.com/site/iliu.ai/) | 🟢 1633ms | ¥0.50/$ (Disclosed) | **0.08x** `Gemini 4 Carbon`<br/><sub>Gemini 0.08x / DeepSeek 2.00x / Grok 0.02x</sub> | — | 461 | `newapi` · OpenAI / GPT · 编程专线 · 多模态 |
-| 22 | [**艾能API**](https://www.aiapipk.com/site/api.ainn.cc/) | 🟢 1613ms | ¥6.68/$ (Auto-parsed) | **0.10x** `Claude Opus 5.5`<br/><sub>Claude 0.20x / GPT 0.04x / Gemini 0.16x</sub> | — | 290 | `newapi` · Claude · OpenAI / GPT · 多模态 |
-| 23 | [**LinoRoute**](https://www.aiapipk.com/site/linoroute.com/) | 🟢 1477ms | ¥6.68/$ (Auto-parsed) | **0.20x** `Claude Opus 5.5`<br/><sub>Claude 0.39x / GPT 0.08x / Gemini 0.32x</sub> | — | 290 | `newapi` · Claude · OpenAI / GPT · Gemini |
-| 24 | [**哈基米**](https://www.aiapipk.com/site/api.gemai.cc/) | 🟢 1395ms | ¥0.01/$ (Auto-parsed) | **0.29x** `Claude Opus 5.5`<br/><sub>Claude 0.29x / GPT 0.10x / Gemini 2.56x</sub> | — | 285 | `newapi` · Claude · Gemini · 国产模型 |
-| 25 | [**钱多多**](https://www.aiapipk.com/site/aigcbest.top/) | 🟢 1389ms | ¥3.50/$ (Auto-parsed) | **0.31x** `Grok 4.20`<br/><sub>Claude 0.42x / Gemini 0.53x / Grok 0.31x</sub> | — | 1016 | `newapi` · 国产模型 · OpenAI / GPT · Grok |
-| 26 | [**酷爱api**](https://www.aiapipk.com/site/api.kuai.host/) | 🟢 1979ms | ¥6.68/$ (Auto-parsed) | **0.11x** `Claude Opus 5.5`<br/><sub>Claude 0.22x / GPT 0.05x / Gemini 0.18x</sub> | — | 290 | `newapi` · Claude · OpenAI / GPT · 多模态 |
-| 27 | [**千流 API**](https://www.aiapipk.com/site/plusapi.cn/) | 🟢 2046ms | ¥6.68/$ (Auto-parsed) | **0.12x** `Claude Opus 5.5`<br/><sub>Claude 0.23x / GPT 0.05x / Gemini 0.19x</sub> | — | 290 | `newapi` · Claude · OpenAI / GPT · Gemini |
-| 28 | [**AnyAIGC中转站**](https://www.aiapipk.com/site/anyaigc.ai/) | 🟢 2138ms | ¥6.68/$ (Auto-parsed) | **0.12x** `Claude Opus 5.5`<br/><sub>Claude 0.25x / GPT 0.05x / Gemini 0.20x</sub> | — | 290 | `newapi` · OpenAI / GPT · Claude · 多模态 |
-| 29 | [**mnapi**](https://www.aiapipk.com/site/mnapi.com/) | 🟢 2483ms | ¥0.30/$ (Disclosed) | **0.02x** `Claude Opus 5.5`<br/><sub>Claude 0.02x / GPT 0.39x / Gemini <0.01x</sub> | — | 258 | `newapi` · Claude · OpenAI / GPT · Gemini |
-| 30 | [**One API**](https://www.aiapipk.com/site/api.aabao.top/) | 🟢 2257ms | ¥1.0/$ (Disclosed) | **0.28x** `Claude Opus 5.5`<br/><sub>DeepSeek 0.08x / Grok 0.03x / GLM 0.31x</sub> | — | 263 | `newapi` · Claude · OpenAI / GPT · Gemini |
+| 1 | [**FlyRouter**](https://www.aiapipk.com/site/flyrouter.ai/) | 🟢 1686ms | ¥6.80/$ (Submitted) | **0.25x** `Claude Opus 5.5`<br/><sub>Claude 0.38x / GPT 0.18x / Gemini 0.31x</sub> | **Recommended**<br/><sub>97.9% · TTFT 3793ms · 111.1 tok/s</sub> | 66 | `newapi` · Claude · OpenAI / GPT · Gemini |
+| 2 | [**WIDO**](https://www.aiapipk.com/site/weifengyun.xyz/) | 🟢 1289ms | ¥1.0/$ (Submitted) | **0.01x** `Claude Opus 5.5`<br/><sub>Claude 0.01x / GPT <0.01x</sub> | **Recommended**<br/><sub>100.0% · TTFT 4228ms · 49.4 tok/s</sub> | 27 | `sub2api` · OpenAI / GPT · Claude · 按量计费 |
+| 3 | [**吨吨Token**](https://www.aiapipk.com/site/dunduntoken.com/) | 🟢 3821ms | ¥1.0/$ (Submitted) | — | **Recommended**<br/><sub>95.8% · TTFT 5794ms · 48.4 tok/s</sub> | 114 | `newapi` · Claude · OpenAI / GPT · Gemini |
+| 4 | [**FuelApi**](https://www.aiapipk.com/site/fuelapi.top/) | 🟢 1275ms | ¥1.0/$ (Submitted) | — | **Recommended**<br/><sub>95.8% · TTFT 7042ms · 49.2 tok/s</sub> | 38 | `newapi` · Claude · OpenAI / GPT · Gemini |
+| 5 | [**gptgod**](https://www.aiapipk.com/site/gptgod.cloud/) | 🟢 1441ms | ¥0.60/$ (Verified) | **0.09x** `Claude Opus 5.5`<br/><sub>Claude 0.09x / DeepSeek 0.27x</sub> | **Fluctuating**<br/><sub>91.7% · TTFT 66468ms · 79.0 tok/s</sub> | 452 | `newapi` · OpenAI / GPT · Claude · DeepSeek |
+| 6 | [**yiluapi**](https://www.aiapipk.com/site/yiluapi.top/) | 🟢 4281ms | ¥1.0/$ (Submitted) | — | **Recommended**<br/><sub>97.6% · TTFT 8683ms · 49.3 tok/s</sub> | 9 | `newapi` · OpenAI / GPT · 多模态 · 按量计费 |
+| 7 | [**nekocode**](https://www.aiapipk.com/site/nekocode.io/) | 🟢 2624ms | ¥1.0/$ (Submitted) | **<0.01x** `Claude Opus 5.5`<br/><sub>Claude 0.05x / GPT <0.01x / Gemini 0.06x</sub> | **Recommended**<br/><sub>91.7% · TTFT 4846ms · 70.8 tok/s</sub> | 46 | `sub2api` · Claude · OpenAI / GPT · Gemini |
+| 8 | [**555 AI API**](https://www.aiapipk.com/site/555aiapi.com/) | 🟢 1371ms | ¥1.0/$ (Submitted) | **0.03x** `Claude Opus 5.5`<br/><sub>Claude 0.09x / GPT <0.01x / DeepSeek 0.19x</sub> | **Fluctuating**<br/><sub>91.7% · TTFT 3264ms · 47.6 tok/s</sub> | 39 | `newapi` · Claude · OpenAI / GPT · 多模态 |
+| 9 | [**清风阁API**](https://www.aiapipk.com/site/qfgapi.com/) | 🟢 2702ms | ¥1.0/$ (Submitted) | **0.10x** `Claude Opus 5.5`<br/><sub>DeepSeek 0.31x / Grok 0.02x / Qwen 0.11x</sub> | **Fluctuating**<br/><sub>85.7% · TTFT 5165ms · 159.5 tok/s</sub> | 91 | `newapi` · 支持发票 · DeepSeek · 国产模型 |
+| 10 | [**灵渠 AI 网关**](https://www.aiapipk.com/site/lingqu.io/) | 🟢 2341ms | ¥6.68/$ (Submitted) | — | **Recommended**<br/><sub>100.0% · TTFT 2368ms · 85.8 tok/s</sub> | — | `custom` · Claude · OpenAI / GPT · Gemini |
+| 11 | [**KFCV50API**](https://www.aiapipk.com/site/kfcv50.link/) | 🟢 1205ms | ¥0.20/$ (Verified) | **0.02x** `Claude Opus 5.5`<br/><sub>Claude 0.02x / Kimi 0.21x / minimax 0.05x</sub> | — | 1443 | `newapi` · OpenAI / GPT · DeepSeek · Claude |
+| 12 | [**openaiLabs**](https://www.aiapipk.com/site/openai-labs.com/) | 🟢 1883ms | ¥0.50/$ (Verified) | **0.08x** `Claude Opus 5.5`<br/><sub>Claude 0.08x / GPT 0.03x / Gemini 0.03x</sub> | — | 313 | `newapi` · OpenAI / GPT · Gemini · DeepSeek |
+| 13 | [**ZEN-AI**](https://www.aiapipk.com/site/zen-ai.top/) | 🟢 1566ms | ¥1.0/$ (Verified) | **0.23x** `Claude Opus 5.5`<br/><sub>Claude 0.23x / GPT 0.04x / Gemini 0.30x</sub> | — | 404 | `newapi` · OpenAI / GPT · Claude · DeepSeek |
+| 14 | [**ggwk1**](https://www.aiapipk.com/site/ggwk1.online/) | 🟢 2837ms | ¥0.60/$ (Verified) | **0.05x** `Claude Opus 5.5`<br/><sub>GPT 0.02x / DeepSeek 0.31x / Qwen 0.25x</sub> | — | 334 | `newapi` · OpenAI / GPT · Gemini · 多模态 |
+| 15 | [**yunai**](https://www.aiapipk.com/site/new.yunai.link/) | 🟢 3812ms | ¥0.50/$ (Verified) | **0.04x** `GPT-6.2 Astra`<br/><sub>GPT 0.04x / DeepSeek 0.04x / Grok <0.01x</sub> | — | 220 | `newapi` · OpenAI / GPT · DeepSeek · Claude |
+| 16 | [**xiaojing**](https://www.aiapipk.com/site/open.xiaojingai.com/) | 🟢 1990ms | ¥1.0/$ (Verified) | **0.06x** `Claude Opus 5.5`<br/><sub>DeepSeek 0.25x / Qwen 2.61x</sub> | — | 167 | `newapi` · OpenAI / GPT · Claude · DeepSeek |
+| 17 | [**MaynorAPI**](https://www.aiapipk.com/site/apipro.maynor1024.live/) | 🟢 3401ms | ¥2.0/$ (Verified) | **0.06x** `Claude Opus 5.5`<br/><sub>Claude 0.12x / GPT 0.02x / Gemini 0.10x</sub> | — | 291 | `newapi` · OpenAI / GPT · Claude · Gemini |
+| 18 | [**chatfire**](https://www.aiapipk.com/site/api.chatfire.cn/) | 🟢 2675ms | ¥1.0/$ (Verified) | **0.22x** `Claude Opus 5.5`<br/><sub>Claude 0.22x / GPT 0.15x / Gemini 0.17x</sub> | — | 786 | `newapi` · OpenAI / GPT · Claude · 多模态 |
+| 19 | [**35-aigcbest**](https://www.aiapipk.com/site/35.aigcbest.top/) | 🟢 3025ms | ¥1.50/$ (Verified) | **0.13x** `Grok 4.20`<br/><sub>Claude 0.18x / DeepSeek 1.61x / Grok 0.13x</sub> | — | 1016 | `newapi` · OpenAI / GPT · Gemini · Grok |
+| 20 | [**kksj**](https://www.aiapipk.com/site/cnapi.kksj.org/) | 🟢 2923ms | ¥1.0/$ (Verified) | **0.27x** `Gemini 4 Carbon`<br/><sub>Gemini 0.27x / DeepSeek 8.00x / GLM 0.93x</sub> | — | 273 | `newapi` · OpenAI / GPT · Claude · Gemini |
+| 21 | [**nekoapi**](https://www.aiapipk.com/site/api.nekoapi.com/) | 🟢 2869ms | ¥2.0/$ (Verified) | **0.18x** `Claude Opus 5.5`<br/><sub>DeepSeek 1.42x / GLM 1.25x</sub> | — | 139 | `newapi` · OpenAI / GPT · Claude · Gemini |
+| 22 | [**LAYSO AI**](https://www.aiapipk.com/site/layso.ai/) | 🟢 2802ms | ¥1.0/$ (Submitted) | **0.05x** `Claude Opus 5.5`<br/><sub>Claude 0.05x / GPT <0.01x / Gemini 0.01x</sub> | **Suspect Downgrade**<br/><sub>91.7% · TTFT 5608ms · 250.4 tok/s</sub> | 140 | `newapi` · 编程专线 · 多模态 · 按量计费 |
+| 23 | [**996444**](https://www.aiapipk.com/site/api.996444.cn/) | 🟢 3123ms | ¥0.40/$ (Verified) | **0.04x** `Claude Opus 5.5`<br/><sub>DeepSeek 0.12x / Grok <0.01x / Qwen 0.04x</sub> | — | 91 | `newapi` · OpenAI / GPT · Gemini · DeepSeek |
+| 24 | [**天下一家大爱盟**](https://www.aiapipk.com/site/daaiapi.com/) | 🟢 2397ms | ¥1.0/$ (Submitted) | **0.05x** `Claude Opus 5.5`<br/><sub>Claude 0.05x / GPT <0.01x / Gemini 0.08x</sub> | **Suspect Downgrade**<br/><sub>91.7% · TTFT 16560ms · 48.8 tok/s</sub> | 94 | `sub2api` · OpenAI / GPT · DeepSeek · Grok |
+| 25 | [**百川汇智**](https://www.aiapipk.com/site/rivernexus.vip/) | 🟢 1291ms | ¥1.0/$ (Submitted) | **0.03x** `Claude Opus 5.5`<br/><sub>Claude 0.03x / GPT <0.01x / Gemini 0.04x</sub> | 🔑 Key Verified | 53 | `newapi` · OpenAI / GPT · 多模态 · 国产模型 |
+| 26 | [**SKY小站**](https://www.aiapipk.com/site/api.skyapi.asia/) | 🟢 1252ms | ¥7.0/$ (Submitted) | **0.02x** `GPT-6.2 Astra`<br/><sub>GPT 0.02x / Grok 0.01x</sub> | 🔑 Key Verified | 44 | `newapi` · Claude · OpenAI / GPT · DeepSeek |
+| 27 | [**NeonFluxai**](https://www.aiapipk.com/site/neonfluxai.com/) | 🟢 1737ms | ¥1.0/$ (Submitted) | **0.04x** `DeepSeek-V4.1-Flash`<br/><sub>DeepSeek 0.04x / GLM 0.13x / Qwen 0.03x</sub> | **Suspect Downgrade**<br/><sub>100.0% · TTFT 3732ms · 124.9 tok/s</sub> | 10 | `newapi` · DeepSeek · 国产模型 · 按量计费 |
+| 28 | [**sbgpt**](https://www.aiapipk.com/site/go.sbgpt.site/) | 🟢 2470ms | ¥0.30/$ (Verified) | — | — | 477 | `newapi` · OpenAI / GPT · DeepSeek · Gemini |
+| 29 | [**MNAPI**](https://www.aiapipk.com/site/mnapi.com/) | 🟢 2738ms | ¥0.20/$ (Verified) | **0.01x** `Claude Opus 5.5`<br/><sub>Claude 0.01x / GPT 0.26x / Gemini <0.01x</sub> | — | 258 | `newapi` · OpenAI / GPT · Gemini · Claude |
+| 30 | [**1key**](https://www.aiapipk.com/site/1key.my/) | 🟢 2593ms | ¥1.0/$ (Submitted) | **0.14x** `智谱 GLM-5.3`<br/><sub>Qwen 0.30x</sub> | 🔑 Key Verified | 26 | `newapi` · 国产模型 · OpenAI / GPT · 多模态 |
 
 ## Recent Confirmed Price & Model Changes
 
 | Time (UTC) | Provider | Group / Model | Event | Delta |
 | :---: | :--- | :--- | :---: | :--- |
-| 2026-12-05 07:33 UTC | [openai-labs.com](https://www.aiapipk.com/site/openai-labs.com/) | `全站` / `gemini-4-hydrogen-medium` | Model Removed | `在线` → `已下架` |
-| 2026-12-05 07:33 UTC | [openai-labs.com](https://www.aiapipk.com/site/openai-labs.com/) | `全站` / `veo-3.1-fast` | Model Added | `未上架` → `新上架` |
-| 2026-12-05 07:33 UTC | [qinzhiai.com](https://www.aiapipk.com/site/qinzhiai.com/) | `全站` / `deepseek-v4.1-flash-1017` | Model Added | `未上架` → `新上架` |
-| 2026-12-05 07:32 UTC | [api.gemai.cc](https://www.aiapipk.com/site/api.gemai.cc/) | `全站` / `\[满血A\]gemini-3.1-pro-preview-thinking-512` | Model Removed | `在线` → `已下架` |
-| 2026-12-05 07:32 UTC | [api.gemai.cc](https://www.aiapipk.com/site/api.gemai.cc/) | `全站` / `\[满血A\]gemini-3.1-pro-preview-thinking-128` | Model Removed | `在线` → `已下架` |
-| 2026-12-05 07:32 UTC | [cottonapi.cloud](https://www.aiapipk.com/site/cottonapi.cloud/) | `全站` / `GLM-4-Flash-250414` | Model Removed | `在线` → `已下架` |
-| 2026-12-05 07:31 UTC | [mzhcloud.com](https://www.aiapipk.com/site/mzhcloud.com/) | `全站` / `qwen4-max` | Model Added | `未上架` → `新上架` |
-| 2026-12-05 07:31 UTC | [mzhcloud.com](https://www.aiapipk.com/site/mzhcloud.com/) | `全站` / `deepseek-v3.2` | Model Added | `未上架` → `新上架` |
-| 2026-12-05 07:31 UTC | [mzhcloud.com](https://www.aiapipk.com/site/mzhcloud.com/) | `全站` / `qwen3.8-flash` | Model Added | `未上架` → `新上架` |
-| 2026-12-05 07:31 UTC | [mzhcloud.com](https://www.aiapipk.com/site/mzhcloud.com/) | `全站` / `qwen3.8-max-0902` | Model Added | `未上架` → `新上架` |
-| 2026-12-05 07:31 UTC | [mzhcloud.com](https://www.aiapipk.com/site/mzhcloud.com/) | `全站` / `minimax-m2.7` | Model Added | `未上架` → `新上架` |
-| 2026-12-05 07:31 UTC | [api.shiyun.io](https://www.aiapipk.com/site/api.shiyun.io/) | `全站` / `veo3.1-lite` | Model Removed | `在线` → `已下架` |
+| 2026-12-06 07:33 UTC | [api.nekoapi.com](https://www.aiapipk.com/site/api.nekoapi.com/) | `全站` / `gemini-3-pro-image` | Model Added | `未上架` → `新上架` |
+| 2026-12-06 07:33 UTC | [openai-labs.com](https://www.aiapipk.com/site/openai-labs.com/) | `全站` / `gemini-3.1-pro-preview-thinking` | Model Removed | `在线` → `已下架` |
+| 2026-12-06 07:32 UTC | [api.squarefaceicon.org](https://www.aiapipk.com/site/api.squarefaceicon.org/) | `default` | Ratio Hike | `0.4x` → `0.45x` (+13%) |
+| 2026-12-06 07:32 UTC | [api.squarefaceicon.org](https://www.aiapipk.com/site/api.squarefaceicon.org/) | `cc2` | Ratio Hike | `0.4x` → `0.45x` (+13%) |
+| 2026-12-06 07:32 UTC | [api.squarefaceicon.org](https://www.aiapipk.com/site/api.squarefaceicon.org/) | `cc1` | Ratio Hike | `0.4x` → `0.45x` (+13%) |
+| 2026-12-06 07:32 UTC | [api.squarefaceicon.org](https://www.aiapipk.com/site/api.squarefaceicon.org/) | `cc-kiro` | Ratio Hike | `0.4x` → `0.45x` (+13%) |
+| 2026-12-06 07:32 UTC | [aitoke.top](https://www.aiapipk.com/site/aitoke.top/) | `全站` / `deepseek-v4-flash` | Model Removed | `在线` → `已下架` |
+| 2026-12-06 07:32 UTC | [aitoke.top](https://www.aiapipk.com/site/aitoke.top/) | `Google Gemini` | Ratio Hike | `0.4x` → `0.6x` (+50%) |
+| 2026-12-06 07:32 UTC | [aitoke.top](https://www.aiapipk.com/site/aitoke.top/) | `全站` / `gemini-4-neon-low` | Model Added | `未上架` → `新上架` |
+| 2026-12-06 07:32 UTC | [aitoke.top](https://www.aiapipk.com/site/aitoke.top/) | `全站` / `gemini-4-argon` | Model Added | `未上架` → `新上架` |
+| 2026-12-06 07:32 UTC | [aitoke.top](https://www.aiapipk.com/site/aitoke.top/) | `全站` / `gemini-4-carbon` | Model Added | `未上架` → `新上架` |
+| 2026-12-06 07:32 UTC | [aitoke.top](https://www.aiapipk.com/site/aitoke.top/) | `全站` / `gemini-4-neon` | Model Added | `未上架` → `新上架` |
 
 ## Verify Any Relay Locally (Zero API Key Upload)
 
