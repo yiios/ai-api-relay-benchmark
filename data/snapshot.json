@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-16T12:21:46.291Z",
+  "updatedAt": "2026-12-17T06:37:42.452Z",
   "source": {
     "name": "AIAPIPK 中转站竞技场",
     "nameEn": "AIAPIPK LLM API Relay Benchmark",
@@ -18,47 +18,279 @@
     "attributionZh": "数据来源：AIAPIPK 中转站竞技场（https://www.aiapipk.com/），采用 CC-BY-4.0 协议开放，引用或二次分发请保留出处链接。"
   },
   "stats": {
-    "totalProviders": 576,
+    "totalProviders": 606,
     "onlineProviders": 426,
-    "degradedProviders": 4,
-    "offlineProviders": 146,
-    "withAutoPricing": 259,
-    "withKnownRate": 177,
-    "activeProbeTargets": 59,
+    "degradedProviders": 15,
+    "offlineProviders": 165,
+    "withAutoPricing": 267,
+    "withKnownRate": 181,
+    "activeProbeTargets": 64,
     "activeProbeSites": 37,
     "fingerprintBankModels": 56,
     "pricingChanges7d": {
-      "trackedSites": 300,
-      "trackedGroups": 5179,
-      "hikes7d": 315,
-      "drops7d": 207,
-      "additions7d": 1691,
-      "removals7d": 1080
+      "trackedSites": 309,
+      "trackedGroups": 5259,
+      "hikes7d": 370,
+      "drops7d": 242,
+      "additions7d": 1700,
+      "removals7d": 1069
     }
   },
   "topSites": [
     {
       "rank": 1,
+      "domain": "gptgod.cloud",
+      "name": "gptgod",
+      "siteUrl": "https://www.aiapipk.com/site/gptgod.cloud/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/gptgod.cloud.svg",
+      "status": "online",
+      "latencyMs": 2127,
+      "panelType": "newapi",
+      "rateTier": "L1_curated",
+      "rateTierLabel": "平台已核实",
+      "rmbPerUsd": 0.6,
+      "hasAutoPricing": true,
+      "autoModelCount": 452,
+      "keyVerified": false,
+      "tags": [
+        "OpenAI / GPT",
+        "Claude",
+        "DeepSeek",
+        "多模态",
+        "国产模型",
+        "Gemini"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 0.9,
+        "officialMultiplier": 0.09,
+        "officialMultiplierText": "0.09x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.09,
+            "discountFold": 0.9
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.2 Sol",
+            "officialMultiplier": 0.09,
+            "discountFold": 0.9
+          }
+        ]
+      },
+      "probe": {
+        "activeModels": 1,
+        "availability24h": 100,
+        "avgTtftMs": 31421,
+        "avgTps": 59.3,
+        "bestVerdict": "recommended",
+        "bestVerdictLabel": "近期抽测正常"
+      }
+    },
+    {
+      "rank": 2,
+      "domain": "api.skyapi.asia",
+      "name": "SKY小站",
+      "siteUrl": "https://www.aiapipk.com/site/api.skyapi.asia/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.skyapi.asia.svg",
+      "status": "online",
+      "latencyMs": 2754,
+      "panelType": "newapi",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 7,
+      "hasAutoPricing": true,
+      "autoModelCount": 37,
+      "keyVerified": true,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "DeepSeek",
+        "编程专线",
+        "多模态",
+        "Grok"
+      ],
+      "frontier": {
+        "primaryModel": "GPT-6.3 Astra",
+        "discountFold": 0.2,
+        "officialMultiplier": 0.02,
+        "officialMultiplierText": "0.02x",
+        "familyHighlights": [
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.02,
+            "discountFold": 0.2
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
+          }
+        ]
+      },
+      "probe": {
+        "activeModels": 1,
+        "availability24h": 100,
+        "avgTtftMs": 11357,
+        "avgTps": 286.8,
+        "bestVerdict": "recommended",
+        "bestVerdictLabel": "近期抽测正常"
+      }
+    },
+    {
+      "rank": 3,
+      "domain": "api.omniproxy.cn",
+      "name": "Omni AI",
+      "siteUrl": "https://www.aiapipk.com/site/api.omniproxy.cn/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.omniproxy.cn.svg",
+      "status": "online",
+      "latencyMs": 4202,
+      "panelType": "sub2api",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 87,
+      "keyVerified": true,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "编程专线",
+        "多模态",
+        "Grok"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 0.7,
+        "officialMultiplier": 0.07,
+        "officialMultiplierText": "0.07x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.05,
+            "discountFold": 0.5
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.12,
+            "discountFold": 1.2
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.42,
+            "discountFold": 4.2
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 0.21,
+            "discountFold": 2.1
+          }
+        ]
+      },
+      "probe": {
+        "activeModels": 3,
+        "availability24h": 93.3,
+        "avgTtftMs": 3108,
+        "avgTps": 270,
+        "bestVerdict": "recommended",
+        "bestVerdictLabel": "近期抽测正常"
+      }
+    },
+    {
+      "rank": 4,
+      "domain": "lingqu.io",
+      "name": "灵渠 AI 网关",
+      "siteUrl": "https://www.aiapipk.com/site/lingqu.io/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/lingqu.io.svg",
+      "status": "online",
+      "latencyMs": 2193,
+      "panelType": "custom",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 6.68,
+      "hasAutoPricing": true,
+      "autoModelCount": 49,
+      "keyVerified": true,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "编程专线",
+        "支持发票",
+        "多模态"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 3,
+        "officialMultiplier": 0.3,
+        "officialMultiplierText": "0.30x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.3,
+            "discountFold": 3
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.2,
+            "discountFold": 2
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.2,
+            "discountFold": 2
+          }
+        ]
+      },
+      "probe": {
+        "activeModels": 3,
+        "availability24h": 93.3,
+        "avgTtftMs": 1226,
+        "avgTps": 107.9,
+        "bestVerdict": "recommended",
+        "bestVerdictLabel": "近期抽测正常"
+      }
+    },
+    {
+      "rank": 5,
       "domain": "woofapi.com",
       "name": "WoofAPI",
       "siteUrl": "https://www.aiapipk.com/site/woofapi.com/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/woofapi.com.svg",
       "status": "online",
-      "latencyMs": 2901,
+      "latencyMs": 1878,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 102,
+      "autoModelCount": 107,
       "keyVerified": true,
       "tags": [
         "OpenAI / GPT",
+        "DeepSeek",
+        "多模态",
         "Claude",
         "Gemini",
-        "国产模型",
-        "多模态",
-        "Grok"
+        "国产模型"
       ],
       "frontier": {
         "primaryModel": null,
@@ -70,29 +302,92 @@
       "probe": {
         "activeModels": 2,
         "availability24h": 100,
-        "avgTtftMs": 4174,
-        "avgTps": 62.9,
+        "avgTtftMs": 3651,
+        "avgTps": 71.3,
         "bestVerdict": "recommended",
         "bestVerdictLabel": "近期抽测正常"
       }
     },
     {
-      "rank": 2,
-      "domain": "miaomux.com",
-      "name": "喵枢api",
-      "siteUrl": "https://www.aiapipk.com/site/miaomux.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/miaomux.com.svg",
+      "rank": 6,
+      "domain": "qfgapi.com",
+      "name": "清风阁API",
+      "siteUrl": "https://www.aiapipk.com/site/qfgapi.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/qfgapi.com.svg",
       "status": "online",
-      "latencyMs": 2367,
+      "latencyMs": 2049,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 8,
+      "autoModelCount": 83,
       "keyVerified": true,
       "tags": [
-        "Claude",
+        "支持发票",
+        "Gemini",
+        "Grok",
+        "DeepSeek",
+        "国产模型",
+        "OpenAI / GPT"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 1,
+        "officialMultiplier": 0.1,
+        "officialMultiplierText": "0.10x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.1,
+            "discountFold": 1
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.35,
+            "discountFold": 3.5
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
+          },
+          {
+            "family": "kimi",
+            "modelLabel": "K3+",
+            "officialMultiplier": 0.4,
+            "discountFold": 4
+          }
+        ]
+      },
+      "probe": {
+        "activeModels": 1,
+        "availability24h": 80,
+        "avgTtftMs": 6791,
+        "avgTps": 54.6,
+        "bestVerdict": "recommended",
+        "bestVerdictLabel": "近期抽测正常"
+      }
+    },
+    {
+      "rank": 7,
+      "domain": "api.txtnb.vip",
+      "name": "文本文档 API",
+      "siteUrl": "https://www.aiapipk.com/site/api.txtnb.vip/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.txtnb.vip.svg",
+      "status": "online",
+      "latencyMs": 2229,
+      "panelType": "newapi",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 11,
+      "keyVerified": true,
+      "tags": [
         "OpenAI / GPT",
         "DeepSeek",
         "按量计费"
@@ -105,22 +400,22 @@
         "familyHighlights": []
       },
       "probe": {
-        "activeModels": 1,
+        "activeModels": 5,
         "availability24h": 100,
-        "avgTtftMs": 4226,
-        "avgTps": 283.7,
+        "avgTtftMs": 4456,
+        "avgTps": 69.6,
         "bestVerdict": "recommended",
         "bestVerdictLabel": "近期抽测正常"
       }
     },
     {
-      "rank": 3,
+      "rank": 8,
       "domain": "ai.hafuke001.top",
       "name": "天空属于哈夫克",
       "siteUrl": "https://www.aiapipk.com/site/ai.hafuke001.top/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/ai.hafuke001.top.svg",
       "status": "online",
-      "latencyMs": 2415,
+      "latencyMs": 3866,
       "panelType": "sub2api",
       "rateTier": "L4_unverified",
       "rateTierLabel": "待核实",
@@ -142,68 +437,62 @@
       "probe": {
         "activeModels": 1,
         "availability24h": 100,
-        "avgTtftMs": 10485,
-        "avgTps": 59,
+        "avgTtftMs": 6334,
+        "avgTps": 55.7,
         "bestVerdict": "recommended",
         "bestVerdictLabel": "近期抽测正常"
       }
     },
     {
-      "rank": 4,
-      "domain": "openai-labs.com",
-      "name": "openaiLabs",
-      "siteUrl": "https://www.aiapipk.com/site/openai-labs.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/openai-labs.com.svg",
+      "rank": 9,
+      "domain": "new.yunai.link",
+      "name": "yunai",
+      "siteUrl": "https://www.aiapipk.com/site/new.yunai.link/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/new.yunai.link.svg",
       "status": "online",
-      "latencyMs": 1324,
+      "latencyMs": 1204,
       "panelType": "newapi",
       "rateTier": "L1_curated",
       "rateTierLabel": "平台已核实",
       "rmbPerUsd": 0.5,
       "hasAutoPricing": true,
-      "autoModelCount": 295,
+      "autoModelCount": 224,
       "keyVerified": false,
       "tags": [
         "OpenAI / GPT",
-        "Gemini",
         "DeepSeek",
-        "多模态",
         "Claude",
-        "国产模型"
+        "编程专线",
+        "多模态",
+        "Gemini"
       ],
       "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.7,
-        "officialMultiplier": 0.07,
-        "officialMultiplierText": "0.07x",
+        "primaryModel": "GPT-6.3 Astra",
+        "discountFold": 0.4,
+        "officialMultiplier": 0.04,
+        "officialMultiplierText": "0.04x",
         "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.07,
-            "discountFold": 0.7
-          },
           {
             "family": "gpt",
             "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.07,
-            "discountFold": 0.7
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 1.4,
-            "discountFold": 14
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
           },
           {
             "family": "grok",
             "modelLabel": "4.20",
+            "officialMultiplier": 0.007,
+            "discountFold": 0.07
+          },
+          {
+            "family": "qwen",
+            "modelLabel": "Qwen3.5 Plus",
             "officialMultiplier": 0.03,
             "discountFold": 0.3
           }
@@ -212,13 +501,13 @@
       "probe": null
     },
     {
-      "rank": 5,
+      "rank": 10,
       "domain": "ggwk1.online",
       "name": "ggwk1",
       "siteUrl": "https://www.aiapipk.com/site/ggwk1.online/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/ggwk1.online.svg",
       "status": "online",
-      "latencyMs": 1937,
+      "latencyMs": 2034,
       "panelType": "newapi",
       "rateTier": "L1_curated",
       "rateTierLabel": "平台已核实",
@@ -229,10 +518,10 @@
       "tags": [
         "OpenAI / GPT",
         "Gemini",
+        "Claude",
         "国产模型",
         "多模态",
-        "Grok",
-        "Claude"
+        "Grok"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
@@ -255,8 +544,8 @@
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.32,
-            "discountFold": 3.2
+            "officialMultiplier": 0.2,
+            "discountFold": 2
           },
           {
             "family": "zhipu",
@@ -275,13 +564,13 @@
       "probe": null
     },
     {
-      "rank": 6,
+      "rank": 11,
       "domain": "cnapi.kksj.org",
       "name": "kksj",
       "siteUrl": "https://www.aiapipk.com/site/cnapi.kksj.org/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/cnapi.kksj.org.svg",
       "status": "online",
-      "latencyMs": 1756,
+      "latencyMs": 1590,
       "panelType": "newapi",
       "rateTier": "L1_curated",
       "rateTierLabel": "平台已核实",
@@ -338,19 +627,196 @@
       "probe": null
     },
     {
-      "rank": 7,
-      "domain": "api.chatfire.cn",
-      "name": "chatfire",
-      "siteUrl": "https://www.aiapipk.com/site/api.chatfire.cn/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/api.chatfire.cn.svg",
+      "rank": 12,
+      "domain": "zen-ai.top",
+      "name": "ZEN-AI",
+      "siteUrl": "https://www.aiapipk.com/site/zen-ai.top/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/zen-ai.top.svg",
       "status": "online",
-      "latencyMs": 2253,
+      "latencyMs": 1829,
       "panelType": "newapi",
       "rateTier": "L1_curated",
       "rateTierLabel": "平台已核实",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 784,
+      "autoModelCount": 431,
+      "keyVerified": false,
+      "tags": [
+        "OpenAI / GPT",
+        "Claude",
+        "DeepSeek",
+        "国产模型",
+        "多模态",
+        "Gemini"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 2.2,
+        "officialMultiplier": 0.22,
+        "officialMultiplierText": "0.22x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.22,
+            "discountFold": 2.2
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "3.1 Pro",
+            "officialMultiplier": 0.3,
+            "discountFold": 3
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 5.6,
+            "discountFold": 56
+          },
+          {
+            "family": "grok",
+            "modelLabel": "Grok 4",
+            "officialMultiplier": 0.1,
+            "discountFold": 1
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 13,
+      "domain": "openai-labs.com",
+      "name": "openaiLabs",
+      "siteUrl": "https://www.aiapipk.com/site/openai-labs.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/openai-labs.com.svg",
+      "status": "online",
+      "latencyMs": 2533,
+      "panelType": "newapi",
+      "rateTier": "L1_curated",
+      "rateTierLabel": "平台已核实",
+      "rmbPerUsd": 0.5,
+      "hasAutoPricing": true,
+      "autoModelCount": 295,
+      "keyVerified": false,
+      "tags": [
+        "OpenAI / GPT",
+        "Gemini",
+        "DeepSeek",
+        "多模态",
+        "Claude",
+        "国产模型"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 0.7,
+        "officialMultiplier": 0.07,
+        "officialMultiplierText": "0.07x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 1.4,
+            "discountFold": 14
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 14,
+      "domain": "35.aigcbest.top",
+      "name": "35-aigcbest",
+      "siteUrl": "https://www.aiapipk.com/site/35.aigcbest.top/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/35.aigcbest.top.svg",
+      "status": "online",
+      "latencyMs": 2613,
+      "panelType": "newapi",
+      "rateTier": "L1_curated",
+      "rateTierLabel": "平台已核实",
+      "rmbPerUsd": 1.5,
+      "hasAutoPricing": true,
+      "autoModelCount": 914,
+      "keyVerified": false,
+      "tags": [
+        "OpenAI / GPT",
+        "Claude",
+        "多模态",
+        "国产模型",
+        "Gemini",
+        "Grok"
+      ],
+      "frontier": {
+        "primaryModel": "Grok 4.20",
+        "discountFold": 1.3,
+        "officialMultiplier": 0.13,
+        "officialMultiplierText": "0.13x",
+        "familyHighlights": [
+          {
+            "family": "deepseek",
+            "modelLabel": "V3.2",
+            "officialMultiplier": 1.6,
+            "discountFold": 16
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.13,
+            "discountFold": 1.3
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 1.55,
+            "discountFold": 15.5
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 15,
+      "domain": "api.chatfire.cn",
+      "name": "chatfire",
+      "siteUrl": "https://www.aiapipk.com/site/api.chatfire.cn/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.chatfire.cn.svg",
+      "status": "online",
+      "latencyMs": 5832,
+      "panelType": "newapi",
+      "rateTier": "L1_curated",
+      "rateTierLabel": "平台已核实",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 788,
       "keyVerified": false,
       "tags": [
         "OpenAI / GPT",
@@ -380,9 +846,9 @@
           },
           {
             "family": "gemini",
-            "modelLabel": "4 Argon",
-            "officialMultiplier": 0.17,
-            "discountFold": 1.7
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
           },
           {
             "family": "deepseek",
@@ -401,185 +867,70 @@
       "probe": null
     },
     {
-      "rank": 8,
-      "domain": "new.yunai.link",
-      "name": "yunai",
-      "siteUrl": "https://www.aiapipk.com/site/new.yunai.link/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/new.yunai.link.svg",
+      "rank": 16,
+      "domain": "api.nekoapi.com",
+      "name": "nekoapi",
+      "siteUrl": "https://www.aiapipk.com/site/api.nekoapi.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.nekoapi.com.svg",
       "status": "online",
-      "latencyMs": 2516,
+      "latencyMs": 1847,
       "panelType": "newapi",
       "rateTier": "L1_curated",
       "rateTierLabel": "平台已核实",
-      "rmbPerUsd": 0.5,
+      "rmbPerUsd": 2,
       "hasAutoPricing": true,
-      "autoModelCount": 224,
+      "autoModelCount": 143,
       "keyVerified": false,
       "tags": [
         "OpenAI / GPT",
-        "DeepSeek",
         "Claude",
-        "编程专线",
+        "Gemini",
+        "DeepSeek",
         "多模态",
-        "国产模型"
+        "Grok"
       ],
       "frontier": {
-        "primaryModel": "GPT-6.3 Astra",
-        "discountFold": 0.4,
-        "officialMultiplier": 0.04,
-        "officialMultiplierText": "0.04x",
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 1.8,
+        "officialMultiplier": 0.18,
+        "officialMultiplierText": "0.18x",
         "familyHighlights": [
           {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.04,
-            "discountFold": 0.4
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.18,
+            "discountFold": 1.8
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.04,
-            "discountFold": 0.4
+            "officialMultiplier": 2.37,
+            "discountFold": 23.7
           },
           {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.007,
-            "discountFold": 0.07
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 3.38,
+            "discountFold": 33.8
           },
           {
-            "family": "qwen",
-            "modelLabel": "Qwen3.5 Plus",
-            "officialMultiplier": 0.02,
-            "discountFold": 0.2
+            "family": "kimi",
+            "modelLabel": "K3+",
+            "officialMultiplier": 1.99,
+            "discountFold": 19.9
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 9,
-      "domain": "zen-ai.top",
-      "name": "ZEN-AI",
-      "siteUrl": "https://www.aiapipk.com/site/zen-ai.top/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/zen-ai.top.svg",
-      "status": "online",
-      "latencyMs": 2148,
-      "panelType": "newapi",
-      "rateTier": "L1_curated",
-      "rateTierLabel": "平台已核实",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 431,
-      "keyVerified": false,
-      "tags": [
-        "OpenAI / GPT",
-        "Claude",
-        "DeepSeek",
-        "国产模型",
-        "Grok",
-        "多模态"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 2.2,
-        "officialMultiplier": 0.22,
-        "officialMultiplierText": "0.22x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.22,
-            "discountFold": 2.2
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Argon",
-            "officialMultiplier": 0.3,
-            "discountFold": 3
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 6.34,
-            "discountFold": 63.4
-          },
-          {
-            "family": "grok",
-            "modelLabel": "Grok 4",
-            "officialMultiplier": 0.1,
-            "discountFold": 1
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 10,
-      "domain": "gptgod.cloud",
-      "name": "gptgod",
-      "siteUrl": "https://www.aiapipk.com/site/gptgod.cloud/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/gptgod.cloud.svg",
-      "status": "online",
-      "latencyMs": 2788,
-      "panelType": "newapi",
-      "rateTier": "L1_curated",
-      "rateTierLabel": "平台已核实",
-      "rmbPerUsd": 0.6,
-      "hasAutoPricing": true,
-      "autoModelCount": 452,
-      "keyVerified": false,
-      "tags": [
-        "OpenAI / GPT",
-        "Claude",
-        "DeepSeek",
-        "多模态",
-        "国产模型",
-        "Gemini"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.9,
-        "officialMultiplier": 0.09,
-        "officialMultiplierText": "0.09x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.2 Sol",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          }
-        ]
-      },
-      "probe": {
-        "activeModels": 1,
-        "availability24h": 40,
-        "avgTtftMs": 48920,
-        "avgTps": 86.8,
-        "bestVerdict": "suspect_downgrade",
-        "bestVerdictLabel": "疑似变弱（降智）"
-      }
-    },
-    {
-      "rank": 11,
+      "rank": 17,
       "domain": "open.xiaojingai.com",
       "name": "xiaojing",
       "siteUrl": "https://www.aiapipk.com/site/open.xiaojingai.com/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/open.xiaojingai.com.svg",
       "status": "online",
-      "latencyMs": 1685,
+      "latencyMs": 3804,
       "panelType": "newapi",
       "rateTier": "L1_curated",
       "rateTierLabel": "平台已核实",
@@ -636,203 +987,13 @@
       "probe": null
     },
     {
-      "rank": 12,
-      "domain": "35.aigcbest.top",
-      "name": "35-aigcbest",
-      "siteUrl": "https://www.aiapipk.com/site/35.aigcbest.top/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/35.aigcbest.top.svg",
-      "status": "online",
-      "latencyMs": 2746,
-      "panelType": "newapi",
-      "rateTier": "L1_curated",
-      "rateTierLabel": "平台已核实",
-      "rmbPerUsd": 1.5,
-      "hasAutoPricing": true,
-      "autoModelCount": 914,
-      "keyVerified": false,
-      "tags": [
-        "OpenAI / GPT",
-        "国产模型",
-        "Claude",
-        "DeepSeek",
-        "Gemini",
-        "多模态"
-      ],
-      "frontier": {
-        "primaryModel": "Grok 4.20",
-        "discountFold": 1.3,
-        "officialMultiplier": 0.13,
-        "officialMultiplierText": "0.13x",
-        "familyHighlights": [
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.29,
-            "discountFold": 2.9
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.13,
-            "discountFold": 1.3
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-5.2",
-            "officialMultiplier": 3.07,
-            "discountFold": 30.7
-          },
-          {
-            "family": "qwen",
-            "modelLabel": "Qwen4-Max",
-            "officialMultiplier": 2.53,
-            "discountFold": 25.3
-          },
-          {
-            "family": "kimi",
-            "modelLabel": "K3+",
-            "officialMultiplier": 1.49,
-            "discountFold": 14.9
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 13,
-      "domain": "api.nekoapi.com",
-      "name": "nekoapi",
-      "siteUrl": "https://www.aiapipk.com/site/api.nekoapi.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/api.nekoapi.com.svg",
-      "status": "online",
-      "latencyMs": 1449,
-      "panelType": "newapi",
-      "rateTier": "L1_curated",
-      "rateTierLabel": "平台已核实",
-      "rmbPerUsd": 2,
-      "hasAutoPricing": true,
-      "autoModelCount": 143,
-      "keyVerified": false,
-      "tags": [
-        "OpenAI / GPT",
-        "Claude",
-        "Gemini",
-        "DeepSeek",
-        "多模态",
-        "Grok"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 1.8,
-        "officialMultiplier": 0.18,
-        "officialMultiplierText": "0.18x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.18,
-            "discountFold": 1.8
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 2.46,
-            "discountFold": 24.6
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 3.38,
-            "discountFold": 33.8
-          },
-          {
-            "family": "kimi",
-            "modelLabel": "K3+",
-            "officialMultiplier": 1.99,
-            "discountFold": 19.9
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 14,
-      "domain": "menghuan.si",
-      "name": "梦幻AI",
-      "siteUrl": "https://www.aiapipk.com/site/menghuan.si/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/menghuan.si.svg",
-      "status": "online",
-      "latencyMs": 2075,
-      "panelType": "sub2api",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 188,
-      "keyVerified": true,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "支持发票",
-        "Grok",
-        "DeepSeek"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.5,
-        "officialMultiplier": 0.05,
-        "officialMultiplierText": "0.05x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.1,
-            "discountFold": 1
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.01,
-            "discountFold": 0.1
-          }
-        ]
-      },
-      "probe": {
-        "activeModels": 1,
-        "availability24h": 83.3,
-        "avgTtftMs": 7062,
-        "avgTps": null,
-        "bestVerdict": "error",
-        "bestVerdictLabel": "服务异常"
-      }
-    },
-    {
-      "rank": 15,
+      "rank": 18,
       "domain": "api.xinyun66.cc",
       "name": "Nebula API",
       "siteUrl": "https://www.aiapipk.com/site/api.xinyun66.cc/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/api.xinyun66.cc.svg",
       "status": "online",
-      "latencyMs": 2121,
+      "latencyMs": 1640,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
@@ -875,8 +1036,8 @@
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 1.03,
-            "discountFold": 10.3
+            "officialMultiplier": 1.02,
+            "discountFold": 10.2
           },
           {
             "family": "grok",
@@ -889,13 +1050,70 @@
       "probe": null
     },
     {
-      "rank": 16,
+      "rank": 19,
+      "domain": "api.996444.cn",
+      "name": "996444",
+      "siteUrl": "https://www.aiapipk.com/site/api.996444.cn/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.996444.cn.svg",
+      "status": "online",
+      "latencyMs": 2080,
+      "panelType": "newapi",
+      "rateTier": "L1_curated",
+      "rateTierLabel": "平台已核实",
+      "rmbPerUsd": 0.4,
+      "hasAutoPricing": true,
+      "autoModelCount": 83,
+      "keyVerified": false,
+      "tags": [
+        "OpenAI / GPT",
+        "Gemini",
+        "DeepSeek",
+        "Grok",
+        "Claude",
+        "国产模型"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 0.4,
+        "officialMultiplier": 0.04,
+        "officialMultiplierText": "0.04x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.14,
+            "discountFold": 1.4
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.01,
+            "discountFold": 0.1
+          },
+          {
+            "family": "kimi",
+            "modelLabel": "K3+",
+            "officialMultiplier": 0.16,
+            "discountFold": 1.6
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 20,
       "domain": "kedaya.ai",
       "name": "Kedaya",
       "siteUrl": "https://www.aiapipk.com/site/kedaya.ai/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/kedaya.ai.svg",
       "status": "online",
-      "latencyMs": 1699,
+      "latencyMs": 1668,
       "panelType": "sub2api",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
@@ -951,248 +1169,154 @@
       },
       "probe": {
         "activeModels": 2,
-        "availability24h": 90,
-        "avgTtftMs": 3317,
-        "avgTps": 73.6,
-        "bestVerdict": "suspect_downgrade",
-        "bestVerdictLabel": "疑似变弱（降智）"
+        "availability24h": 80,
+        "avgTtftMs": 3164,
+        "avgTps": 64.7,
+        "bestVerdict": "review",
+        "bestVerdictLabel": "专项疑点待复核"
       }
     },
     {
-      "rank": 17,
-      "domain": "api.996444.cn",
-      "name": "996444",
-      "siteUrl": "https://www.aiapipk.com/site/api.996444.cn/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/api.996444.cn.svg",
+      "rank": 21,
+      "domain": "myapi-ai.com",
+      "name": "墨云 API",
+      "siteUrl": "https://www.aiapipk.com/site/myapi-ai.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/myapi-ai.com.svg",
       "status": "online",
-      "latencyMs": 2461,
-      "panelType": "newapi",
-      "rateTier": "L1_curated",
-      "rateTierLabel": "平台已核实",
-      "rmbPerUsd": 0.4,
-      "hasAutoPricing": true,
-      "autoModelCount": 79,
-      "keyVerified": false,
-      "tags": [
-        "OpenAI / GPT",
-        "Gemini",
-        "DeepSeek",
-        "国产模型",
-        "Grok"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.4,
-        "officialMultiplier": 0.04,
-        "officialMultiplierText": "0.04x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.04,
-            "discountFold": 0.4
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.14,
-            "discountFold": 1.4
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.01,
-            "discountFold": 0.1
-          },
-          {
-            "family": "qwen",
-            "modelLabel": "Qwen4-Max",
-            "officialMultiplier": 0.07,
-            "discountFold": 0.7
-          },
-          {
-            "family": "kimi",
-            "modelLabel": "K3+",
-            "officialMultiplier": 0.2,
-            "discountFold": 2
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 18,
-      "domain": "layso.ai",
-      "name": "LAYSO AI",
-      "siteUrl": "https://www.aiapipk.com/site/layso.ai/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/layso.ai.svg",
-      "status": "online",
-      "latencyMs": 1249,
+      "latencyMs": 3179,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 102,
+      "autoModelCount": 271,
       "keyVerified": true,
       "tags": [
-        "编程专线",
-        "多模态",
-        "按量计费",
+        "Claude",
+        "OpenAI / GPT",
         "Gemini",
-        "DeepSeek",
-        "国产模型"
+        "编程专线",
+        "支持发票",
+        "免费额度"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 1.2,
+        "officialMultiplier": 0.12,
+        "officialMultiplierText": "0.12x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.12,
+            "discountFold": 1.2
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.11,
+            "discountFold": 1.1
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.43,
+            "discountFold": 4.3
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 0.32,
+            "discountFold": 3.2
+          }
+        ]
+      },
+      "probe": {
+        "activeModels": 3,
+        "availability24h": 86.7,
+        "avgTtftMs": 4631,
+        "avgTps": 63.2,
+        "bestVerdict": "review",
+        "bestVerdictLabel": "专项疑点待复核"
+      }
+    },
+    {
+      "rank": 22,
+      "domain": "iliu.ai",
+      "name": "心流api",
+      "siteUrl": "https://www.aiapipk.com/site/iliu.ai/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/iliu.ai.svg",
+      "status": "online",
+      "latencyMs": 1397,
+      "panelType": "newapi",
+      "rateTier": "L3_description",
+      "rateTierLabel": "简介标注",
+      "rmbPerUsd": 0.5,
+      "hasAutoPricing": true,
+      "autoModelCount": 463,
+      "keyVerified": false,
+      "tags": [
+        "OpenAI / GPT",
+        "编程专线",
+        "多模态",
+        "支持发票",
+        "Gemini",
+        "国产模型"
+      ],
+      "frontier": {
+        "primaryModel": "Gemini 4 Carbon",
         "discountFold": 0.7,
         "officialMultiplier": 0.07,
         "officialMultiplierText": "0.07x",
         "familyHighlights": [
           {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
             "officialMultiplier": 0.07,
             "discountFold": 0.7
           },
           {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.006,
-            "discountFold": 0.06
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.06,
-            "discountFold": 0.6
-          },
-          {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
+            "officialMultiplier": 0.09,
+            "discountFold": 0.9
           },
           {
             "family": "grok",
             "modelLabel": "4.7",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 19,
-      "domain": "aigc-token.com",
-      "name": "AIGC Token",
-      "siteUrl": "https://www.aiapipk.com/site/aigc-token.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/aigc-token.com.svg",
-      "status": "online",
-      "latencyMs": 1548,
-      "panelType": "newapi",
-      "rateTier": "L3_description",
-      "rateTierLabel": "简介标注",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 362,
-      "keyVerified": false,
-      "tags": [
-        "OpenAI / GPT",
-        "支持发票",
-        "国产模型",
-        "Claude",
-        "DeepSeek",
-        "Grok"
-      ],
-      "frontier": {
-        "primaryModel": "GPT-6.3 Astra",
-        "discountFold": 1.5,
-        "officialMultiplier": 0.15,
-        "officialMultiplierText": "0.15x",
-        "familyHighlights": [
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 5.09,
-            "discountFold": 50.9
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 20,
-      "domain": "api.oairoute.com",
-      "name": "OAIRoute",
-      "siteUrl": "https://www.aiapipk.com/site/api.oairoute.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/api.oairoute.com.svg",
-      "status": "online",
-      "latencyMs": 1508,
-      "panelType": "newapi",
-      "rateTier": "L3_description",
-      "rateTierLabel": "简介标注",
-      "rmbPerUsd": 6.7,
-      "hasAutoPricing": true,
-      "autoModelCount": 242,
-      "keyVerified": false,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "国产模型",
-        "Grok",
-        "多模态"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 1.9,
-        "officialMultiplier": 0.19,
-        "officialMultiplierText": "0.19x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.19,
-            "discountFold": 1.9
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
             "officialMultiplier": 0.07,
             "discountFold": 0.7
           },
           {
             "family": "zhipu",
             "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 1.7,
-            "discountFold": 17
+            "officialMultiplier": 0.84,
+            "discountFold": 8.4
           },
           {
             "family": "kimi",
             "modelLabel": "K3+",
-            "officialMultiplier": 1,
-            "discountFold": 10
+            "officialMultiplier": 0.5,
+            "discountFold": 5
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 21,
+      "rank": 23,
       "domain": "daaiapi.com",
       "name": "天下一家大爱盟",
       "siteUrl": "https://www.aiapipk.com/site/daaiapi.com/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/daaiapi.com.svg",
       "status": "online",
-      "latencyMs": 1483,
+      "latencyMs": 1244,
       "panelType": "sub2api",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
@@ -1241,21 +1365,381 @@
           {
             "family": "grok",
             "modelLabel": "4.7",
-            "officialMultiplier": 0.37,
-            "discountFold": 3.7
+            "officialMultiplier": 0.36,
+            "discountFold": 3.6
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 22,
+      "rank": 24,
+      "domain": "yibuapi.com",
+      "name": "yibuapi",
+      "siteUrl": "https://www.aiapipk.com/site/yibuapi.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/yibuapi.com.svg",
+      "status": "online",
+      "latencyMs": 1198,
+      "panelType": "newapi",
+      "rateTier": "L3_description",
+      "rateTierLabel": "简介标注",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 353,
+      "keyVerified": false,
+      "tags": [
+        "国产模型",
+        "Gemini",
+        "OpenAI / GPT",
+        "Claude",
+        "Grok",
+        "DeepSeek"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 3,
+        "officialMultiplier": 0.3,
+        "officialMultiplierText": "0.30x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.3,
+            "discountFold": 3
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.3,
+            "discountFold": 3
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Argon",
+            "officialMultiplier": 0.3,
+            "discountFold": 3
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.55,
+            "discountFold": 5.5
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.7",
+            "officialMultiplier": 0.3,
+            "discountFold": 3
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 25,
+      "domain": "foxrouter.org",
+      "name": "FoxRouter",
+      "siteUrl": "https://www.aiapipk.com/site/foxrouter.org/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/foxrouter.org.svg",
+      "status": "online",
+      "latencyMs": 1988,
+      "panelType": "newapi",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 122,
+      "keyVerified": true,
+      "tags": [
+        "国产模型",
+        "支持发票",
+        "OpenAI / GPT",
+        "多模态",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 1.5,
+        "officialMultiplier": 0.15,
+        "officialMultiplierText": "0.15x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.15,
+            "discountFold": 1.5
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.15,
+            "discountFold": 1.5
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.15,
+            "discountFold": 1.5
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 2.54,
+            "discountFold": 25.4
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.7",
+            "officialMultiplier": 0.15,
+            "discountFold": 1.5
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 26,
+      "domain": "api.bbww.top",
+      "name": "旺旺中转站",
+      "siteUrl": "https://www.aiapipk.com/site/api.bbww.top/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.bbww.top.svg",
+      "status": "online",
+      "latencyMs": 1937,
+      "panelType": "newapi",
+      "rateTier": "L3_description",
+      "rateTierLabel": "简介标注",
+      "rmbPerUsd": 0.4,
+      "hasAutoPricing": true,
+      "autoModelCount": 243,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "多模态",
+        "Grok",
+        "国产模型"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 0.6,
+        "officialMultiplier": 0.06,
+        "officialMultiplierText": "0.06x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.06,
+            "discountFold": 0.6
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.22,
+            "discountFold": 2.2
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 0.41,
+            "discountFold": 4.1
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 27,
+      "domain": "aigcbest.top",
+      "name": "钱多多",
+      "siteUrl": "https://www.aiapipk.com/site/aigcbest.top/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/aigcbest.top.svg",
+      "status": "online",
+      "latencyMs": 1387,
+      "panelType": "newapi",
+      "rateTier": "L3_status_api",
+      "rateTierLabel": "官网读取",
+      "rmbPerUsd": 3.5,
+      "hasAutoPricing": true,
+      "autoModelCount": 914,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "国产模型",
+        "OpenAI / GPT",
+        "多模态",
+        "Grok",
+        "DeepSeek"
+      ],
+      "frontier": {
+        "primaryModel": "Grok 4.20",
+        "discountFold": 3.1,
+        "officialMultiplier": 0.31,
+        "officialMultiplierText": "0.31x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 4.7",
+            "officialMultiplier": 0.52,
+            "discountFold": 5.2
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4 Flash",
+            "officialMultiplier": 2.5,
+            "discountFold": 25
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.31,
+            "discountFold": 3.1
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 2.96,
+            "discountFold": 29.6
+          },
+          {
+            "family": "qwen",
+            "modelLabel": "Qwen4-Max",
+            "officialMultiplier": 5.9,
+            "discountFold": 59
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 28,
+      "domain": "api.oairoute.com",
+      "name": "OAIRoute",
+      "siteUrl": "https://www.aiapipk.com/site/api.oairoute.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.oairoute.com.svg",
+      "status": "online",
+      "latencyMs": 1467,
+      "panelType": "newapi",
+      "rateTier": "L3_description",
+      "rateTierLabel": "简介标注",
+      "rmbPerUsd": 6.7,
+      "hasAutoPricing": true,
+      "autoModelCount": 240,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "国产模型",
+        "Grok",
+        "多模态"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 2.8,
+        "officialMultiplier": 0.28,
+        "officialMultiplierText": "0.28x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.28,
+            "discountFold": 2.8
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 1.04,
+            "discountFold": 10.4
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 29,
+      "domain": "fastaitoken.com",
+      "name": "FastAIToken",
+      "siteUrl": "https://www.aiapipk.com/site/fastaitoken.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/fastaitoken.com.svg",
+      "status": "online",
+      "latencyMs": 1150,
+      "panelType": "sub2api",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 91,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "DeepSeek",
+        "国产模型",
+        "Gemini",
+        "多模态"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 2.2,
+        "officialMultiplier": 0.22,
+        "officialMultiplierText": "0.22x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.22,
+            "discountFold": 2.2
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.12,
+            "discountFold": 1.2
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.59,
+            "discountFold": 5.9
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 1.35,
+            "discountFold": 13.5
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 30,
       "domain": "ramofio.com",
       "name": "RamoFio",
       "siteUrl": "https://www.aiapipk.com/site/ramofio.com/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/ramofio.com.svg",
       "status": "online",
-      "latencyMs": 1461,
+      "latencyMs": 1623,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
@@ -1298,8 +1782,8 @@
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.11,
-            "discountFold": 1.1
+            "officialMultiplier": 0.1,
+            "discountFold": 1
           },
           {
             "family": "zhipu",
@@ -1312,103 +1796,46 @@
       "probe": {
         "activeModels": 2,
         "availability24h": 100,
-        "avgTtftMs": 5167,
-        "avgTps": 227.7,
+        "avgTtftMs": 3735,
+        "avgTps": 231.4,
         "bestVerdict": "fluctuating",
         "bestVerdictLabel": "抽测有异常"
       }
     },
     {
-      "rank": 23,
-      "domain": "superai.sbs",
-      "name": "SuperAI",
-      "siteUrl": "https://www.aiapipk.com/site/superai.sbs/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/superai.sbs.svg",
+      "rank": 31,
+      "domain": "thinkweft.com",
+      "name": "ThinkWeft 织思",
+      "siteUrl": "https://www.aiapipk.com/site/thinkweft.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/thinkweft.com.svg",
       "status": "online",
-      "latencyMs": 2253,
-      "panelType": "sub2api",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 118,
-      "keyVerified": false,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "DeepSeek",
-        "免费额度",
-        "按量计费"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.8,
-        "officialMultiplier": 0.08,
-        "officialMultiplierText": "0.08x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.08,
-            "discountFold": 0.8
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.04,
-            "discountFold": 0.4
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.1,
-            "discountFold": 1
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 24,
-      "domain": "foxrouter.org",
-      "name": "FoxRouter",
-      "siteUrl": "https://www.aiapipk.com/site/foxrouter.org/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/foxrouter.org.svg",
-      "status": "online",
-      "latencyMs": 2255,
+      "latencyMs": 2003,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 122,
+      "autoModelCount": 106,
       "keyVerified": true,
       "tags": [
-        "国产模型",
-        "支持发票",
+        "Claude",
         "OpenAI / GPT",
-        "多模态",
+        "Gemini",
         "DeepSeek",
-        "Gemini"
+        "编程专线",
+        "国产模型"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 1.5,
-        "officialMultiplier": 0.15,
-        "officialMultiplierText": "0.15x",
+        "discountFold": 1.1,
+        "officialMultiplier": 0.11,
+        "officialMultiplierText": "0.11x",
         "familyHighlights": [
           {
             "family": "claude",
             "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
+            "officialMultiplier": 0.11,
+            "discountFold": 1.1
           },
           {
             "family": "gpt",
@@ -1419,33 +1846,159 @@
           {
             "family": "gemini",
             "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
+            "officialMultiplier": 0.09,
+            "discountFold": 0.9
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 2.55,
-            "discountFold": 25.5
+            "officialMultiplier": 0.14,
+            "discountFold": 1.4
           },
           {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 0.14,
+            "discountFold": 1.4
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 25,
+      "rank": 32,
+      "domain": "arcaiapi.com",
+      "name": "ArcAi",
+      "siteUrl": "https://www.aiapipk.com/site/arcaiapi.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/arcaiapi.com.svg",
+      "status": "online",
+      "latencyMs": 1898,
+      "panelType": "sub2api",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 99,
+      "keyVerified": true,
+      "tags": [
+        "OpenAI / GPT",
+        "Claude",
+        "DeepSeek",
+        "国产模型",
+        "Grok",
+        "Gemini"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 0.7,
+        "officialMultiplier": 0.07,
+        "officialMultiplierText": "0.07x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.007,
+            "discountFold": 0.07
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.14,
+            "discountFold": 1.4
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.7",
+            "officialMultiplier": 0.36,
+            "discountFold": 3.6
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 33,
+      "domain": "linoroute.com",
+      "name": "LinoRoute",
+      "siteUrl": "https://www.aiapipk.com/site/linoroute.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/linoroute.com.svg",
+      "status": "online",
+      "latencyMs": 1575,
+      "panelType": "newapi",
+      "rateTier": "L3_status_api",
+      "rateTierLabel": "官网读取",
+      "rmbPerUsd": 6.692,
+      "hasAutoPricing": true,
+      "autoModelCount": 279,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "多模态",
+        "按量计费",
+        "DeepSeek"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 3.9,
+        "officialMultiplier": 0.39,
+        "officialMultiplierText": "0.39x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.39,
+            "discountFold": 3.9
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.48,
+            "discountFold": 4.8
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.32,
+            "discountFold": 3.2
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 1.12,
+            "discountFold": 11.2
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.7",
+            "officialMultiplier": 0.97,
+            "discountFold": 9.7
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 34,
       "domain": "mnapi.com",
       "name": "MNAPI",
       "siteUrl": "https://www.aiapipk.com/site/mnapi.com/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/mnapi.com.svg",
       "status": "online",
-      "latencyMs": 2233,
+      "latencyMs": 2525,
       "panelType": "newapi",
       "rateTier": "L3_description",
       "rateTierLabel": "简介标注",
@@ -1496,13 +2049,139 @@
       "probe": null
     },
     {
-      "rank": 26,
+      "rank": 35,
+      "domain": "ocgrouter.com",
+      "name": "ocgRouter",
+      "siteUrl": "https://www.aiapipk.com/site/ocgrouter.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/ocgrouter.com.svg",
+      "status": "online",
+      "latencyMs": 2030,
+      "panelType": "newapi",
+      "rateTier": "L3_description",
+      "rateTierLabel": "简介标注",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 360,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "国产模型",
+        "Grok",
+        "多模态"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 2.4,
+        "officialMultiplier": 0.24,
+        "officialMultiplierText": "0.24x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.24,
+            "discountFold": 2.4
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.15,
+            "discountFold": 1.5
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.15,
+            "discountFold": 1.5
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.51,
+            "discountFold": 5.1
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.14,
+            "discountFold": 1.4
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 36,
+      "domain": "runapi.co",
+      "name": "RunAPI",
+      "siteUrl": "https://www.aiapipk.com/site/runapi.co/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/runapi.co.svg",
+      "status": "online",
+      "latencyMs": 1252,
+      "panelType": "newapi",
+      "rateTier": "L3_status_api",
+      "rateTierLabel": "官网读取",
+      "rmbPerUsd": 6.75,
+      "hasAutoPricing": true,
+      "autoModelCount": 205,
+      "keyVerified": false,
+      "tags": [
+        "国产模型",
+        "OpenAI / GPT",
+        "多模态",
+        "Claude",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 6,
+        "officialMultiplier": 0.6,
+        "officialMultiplierText": "0.60x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.6,
+            "discountFold": 6
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.4,
+            "discountFold": 4
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.42,
+            "discountFold": 4.2
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 4.12,
+            "discountFold": 41.2
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.7",
+            "officialMultiplier": 0.3,
+            "discountFold": 3
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 37,
       "domain": "cdnai.org",
       "name": "CDNAI",
       "siteUrl": "https://www.aiapipk.com/site/cdnai.org/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/cdnai.org.svg",
       "status": "online",
-      "latencyMs": 1495,
+      "latencyMs": 1877,
       "panelType": "newapi",
       "rateTier": "L3_status_api",
       "rateTierLabel": "官网读取",
@@ -1539,8 +2218,8 @@
           {
             "family": "gemini",
             "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.17,
-            "discountFold": 1.7
+            "officialMultiplier": 0.45,
+            "discountFold": 4.5
           },
           {
             "family": "deepseek",
@@ -1559,102 +2238,102 @@
       "probe": null
     },
     {
-      "rank": 27,
-      "domain": "plusapi.cn",
-      "name": "千流 API",
-      "siteUrl": "https://www.aiapipk.com/site/plusapi.cn/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/plusapi.cn.svg",
+      "rank": 38,
+      "domain": "layso.ai",
+      "name": "LAYSO AI",
+      "siteUrl": "https://www.aiapipk.com/site/layso.ai/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/layso.ai.svg",
       "status": "online",
-      "latencyMs": 1553,
+      "latencyMs": 2452,
       "panelType": "newapi",
-      "rateTier": "L3_status_api",
-      "rateTierLabel": "官网读取",
-      "rmbPerUsd": 6.692,
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 279,
-      "keyVerified": false,
+      "autoModelCount": 103,
+      "keyVerified": true,
       "tags": [
-        "Claude",
+        "编程专线",
+        "多模态",
+        "按量计费",
         "OpenAI / GPT",
         "Gemini",
-        "DeepSeek",
-        "编程专线",
-        "按量计费"
+        "国产模型"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 3.5,
-        "officialMultiplier": 0.35,
-        "officialMultiplierText": "0.35x",
+        "discountFold": 0.7,
+        "officialMultiplier": 0.07,
+        "officialMultiplierText": "0.07x",
         "familyHighlights": [
           {
             "family": "claude",
             "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.35,
-            "discountFold": 3.5
+            "officialMultiplier": 0.07,
+            "discountFold": 0.7
           },
           {
             "family": "gpt",
             "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.53,
-            "discountFold": 5.3
+            "officialMultiplier": 0.002,
+            "discountFold": 0.02
           },
           {
             "family": "gemini",
             "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.17,
-            "discountFold": 1.7
+            "officialMultiplier": 0.06,
+            "discountFold": 0.6
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.61,
-            "discountFold": 6.1
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
           },
           {
             "family": "grok",
             "modelLabel": "4.7",
-            "officialMultiplier": 0.53,
-            "discountFold": 5.3
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 28,
-      "domain": "fastaitoken.com",
-      "name": "FastAIToken",
-      "siteUrl": "https://www.aiapipk.com/site/fastaitoken.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/fastaitoken.com.svg",
+      "rank": 39,
+      "domain": "superai.sbs",
+      "name": "SuperAI",
+      "siteUrl": "https://www.aiapipk.com/site/superai.sbs/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/superai.sbs.svg",
       "status": "online",
-      "latencyMs": 1369,
+      "latencyMs": 4038,
       "panelType": "sub2api",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 91,
+      "autoModelCount": 118,
       "keyVerified": false,
       "tags": [
         "Claude",
         "OpenAI / GPT",
-        "DeepSeek",
-        "国产模型",
         "Gemini",
-        "多模态"
+        "DeepSeek",
+        "免费额度",
+        "按量计费"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 2.2,
-        "officialMultiplier": 0.22,
-        "officialMultiplierText": "0.22x",
+        "discountFold": 0.8,
+        "officialMultiplier": 0.08,
+        "officialMultiplierText": "0.08x",
         "familyHighlights": [
           {
             "family": "claude",
             "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.22,
-            "discountFold": 2.2
+            "officialMultiplier": 0.08,
+            "discountFold": 0.8
           },
           {
             "family": "gpt",
@@ -1665,33 +2344,27 @@
           {
             "family": "gemini",
             "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.12,
-            "discountFold": 1.2
+            "officialMultiplier": 0.05,
+            "discountFold": 0.5
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.6,
-            "discountFold": 6
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 1.35,
-            "discountFold": 13.5
+            "officialMultiplier": 0.1,
+            "discountFold": 1
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 29,
+      "rank": 40,
       "domain": "go.sbgpt.site",
       "name": "sbgpt",
       "siteUrl": "https://www.aiapipk.com/site/go.sbgpt.site/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/go.sbgpt.site.svg",
       "status": "online",
-      "latencyMs": 2228,
+      "latencyMs": 2760,
       "panelType": "newapi",
       "rateTier": "L1_curated",
       "rateTierLabel": "平台已核实",
@@ -1702,10 +2375,10 @@
       "tags": [
         "OpenAI / GPT",
         "DeepSeek",
-        "多模态",
         "Gemini",
-        "Grok",
-        "国产模型"
+        "国产模型",
+        "多模态",
+        "Claude"
       ],
       "frontier": {
         "primaryModel": null,
@@ -1722,8 +2395,8 @@
           {
             "family": "gpt",
             "modelLabel": "GPT-5",
-            "officialMultiplier": 0.009,
-            "discountFold": 0.09
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
           },
           {
             "family": "deepseek",
@@ -1734,713 +2407,12 @@
           {
             "family": "grok",
             "modelLabel": "Grok 3",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-4.5",
-            "officialMultiplier": 0.01,
-            "discountFold": 0.1
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 30,
-      "domain": "api.kuai.host",
-      "name": "酷爱api",
-      "siteUrl": "https://www.aiapipk.com/site/api.kuai.host/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/api.kuai.host.svg",
-      "status": "online",
-      "latencyMs": 1699,
-      "panelType": "newapi",
-      "rateTier": "L3_status_api",
-      "rateTierLabel": "官网读取",
-      "rmbPerUsd": 6.692,
-      "hasAutoPricing": true,
-      "autoModelCount": 279,
-      "keyVerified": false,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "多模态",
-        "DeepSeek",
-        "国产模型"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 3.7,
-        "officialMultiplier": 0.37,
-        "officialMultiplierText": "0.37x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.37,
-            "discountFold": 3.7
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.55,
-            "discountFold": 5.5
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.18,
-            "discountFold": 1.8
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.64,
-            "discountFold": 6.4
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.55,
-            "discountFold": 5.5
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 31,
-      "domain": "weipangai.com",
-      "name": "WeiPang",
-      "siteUrl": "https://www.aiapipk.com/site/weipangai.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/weipangai.com.svg",
-      "status": "online",
-      "latencyMs": 1654,
-      "panelType": "sub2api",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 82,
-      "keyVerified": true,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "DeepSeek",
-        "编程专线",
-        "多模态"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.4,
-        "officialMultiplier": 0.04,
-        "officialMultiplierText": "0.04x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
             "officialMultiplier": 0.04,
             "discountFold": 0.4
           },
           {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.06,
-            "discountFold": 0.6
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.17,
-            "discountFold": 1.7
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.01,
-            "discountFold": 0.1
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 32,
-      "domain": "runapi.co",
-      "name": "RunAPI",
-      "siteUrl": "https://www.aiapipk.com/site/runapi.co/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/runapi.co.svg",
-      "status": "online",
-      "latencyMs": 1246,
-      "panelType": "newapi",
-      "rateTier": "L3_status_api",
-      "rateTierLabel": "官网读取",
-      "rmbPerUsd": 6.75,
-      "hasAutoPricing": true,
-      "autoModelCount": 205,
-      "keyVerified": false,
-      "tags": [
-        "国产模型",
-        "OpenAI / GPT",
-        "多模态",
-        "Gemini",
-        "Claude",
-        "Grok"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 6,
-        "officialMultiplier": 0.6,
-        "officialMultiplierText": "0.60x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.6,
-            "discountFold": 6
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.4,
-            "discountFold": 4
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.42,
-            "discountFold": 4.2
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 4.13,
-            "discountFold": 41.3
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.3,
-            "discountFold": 3
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 33,
-      "domain": "thinkweft.com",
-      "name": "ThinkWeft 织思",
-      "siteUrl": "https://www.aiapipk.com/site/thinkweft.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/thinkweft.com.svg",
-      "status": "online",
-      "latencyMs": 2292,
-      "panelType": "newapi",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 106,
-      "keyVerified": true,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "DeepSeek",
-        "编程专线",
-        "国产模型"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 1.1,
-        "officialMultiplier": 0.11,
-        "officialMultiplierText": "0.11x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.11,
-            "discountFold": 1.1
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.14,
-            "discountFold": 1.4
-          },
-          {
             "family": "zhipu",
-            "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 0.14,
-            "discountFold": 1.4
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 34,
-      "domain": "nomissapi.com",
-      "name": "NoMiss API",
-      "siteUrl": "https://www.aiapipk.com/site/nomissapi.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/nomissapi.com.svg",
-      "status": "online",
-      "latencyMs": 1379,
-      "panelType": "newapi",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 74,
-      "keyVerified": true,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "DeepSeek",
-        "编程专线",
-        "多模态"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.9,
-        "officialMultiplier": 0.09,
-        "officialMultiplierText": "0.09x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 4.71,
-            "discountFold": 47.1
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          }
-        ]
-      },
-      "probe": {
-        "activeModels": 1,
-        "availability24h": 60,
-        "avgTtftMs": 105926,
-        "avgTps": 188.5,
-        "bestVerdict": "suspect_swap",
-        "bestVerdictLabel": "疑似偷换模型"
-      }
-    },
-    {
-      "rank": 35,
-      "domain": "arcaiapi.com",
-      "name": "ArcAi",
-      "siteUrl": "https://www.aiapipk.com/site/arcaiapi.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/arcaiapi.com.svg",
-      "status": "online",
-      "latencyMs": 3654,
-      "panelType": "sub2api",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 125,
-      "keyVerified": true,
-      "tags": [
-        "OpenAI / GPT",
-        "Claude",
-        "DeepSeek",
-        "国产模型",
-        "Grok",
-        "Gemini"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.7,
-        "officialMultiplier": 0.07,
-        "officialMultiplierText": "0.07x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.07,
-            "discountFold": 0.7
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.007,
-            "discountFold": 0.07
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.07,
-            "discountFold": 0.7
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.14,
-            "discountFold": 1.4
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.37,
-            "discountFold": 3.7
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 36,
-      "domain": "api.bbww.top",
-      "name": "旺旺中转站",
-      "siteUrl": "https://www.aiapipk.com/site/api.bbww.top/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/api.bbww.top.svg",
-      "status": "online",
-      "latencyMs": 2688,
-      "panelType": "newapi",
-      "rateTier": "L3_description",
-      "rateTierLabel": "简介标注",
-      "rmbPerUsd": 0.4,
-      "hasAutoPricing": true,
-      "autoModelCount": 237,
-      "keyVerified": false,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "多模态",
-        "Grok",
-        "国产模型"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.6,
-        "officialMultiplier": 0.06,
-        "officialMultiplierText": "0.06x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.06,
-            "discountFold": 0.6
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.22,
-            "discountFold": 2.2
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 0.68,
-            "discountFold": 6.8
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 37,
-      "domain": "digitalcats.cc",
-      "name": "电子猫",
-      "siteUrl": "https://www.aiapipk.com/site/digitalcats.cc/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/digitalcats.cc.svg",
-      "status": "online",
-      "latencyMs": 1388,
-      "panelType": "sub2api",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 67,
-      "keyVerified": true,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "DeepSeek",
-        "多模态",
-        "国产模型",
-        "Gemini"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.7,
-        "officialMultiplier": 0.07,
-        "officialMultiplierText": "0.07x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.07,
-            "discountFold": 0.7
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.07,
-            "discountFold": 0.7
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 0.17,
-            "discountFold": 1.7
-          }
-        ]
-      },
-      "probe": {
-        "activeModels": 1,
-        "availability24h": 60,
-        "avgTtftMs": 36662,
-        "avgTps": 94.5,
-        "bestVerdict": "review",
-        "bestVerdictLabel": "专项疑点待复核"
-      }
-    },
-    {
-      "rank": 38,
-      "domain": "yibuapi.com",
-      "name": "yibuapi",
-      "siteUrl": "https://www.aiapipk.com/site/yibuapi.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/yibuapi.com.svg",
-      "status": "online",
-      "latencyMs": 2198,
-      "panelType": "newapi",
-      "rateTier": "L3_description",
-      "rateTierLabel": "简介标注",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 353,
-      "keyVerified": false,
-      "tags": [
-        "国产模型",
-        "Gemini",
-        "OpenAI / GPT",
-        "Claude",
-        "DeepSeek",
-        "多模态"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 3,
-        "officialMultiplier": 0.3,
-        "officialMultiplierText": "0.30x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.3,
-            "discountFold": 3
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.3,
-            "discountFold": 3
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.3,
-            "discountFold": 3
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.57,
-            "discountFold": 5.7
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.3,
-            "discountFold": 3
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 39,
-      "domain": "linoroute.com",
-      "name": "LinoRoute",
-      "siteUrl": "https://www.aiapipk.com/site/linoroute.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/linoroute.com.svg",
-      "status": "online",
-      "latencyMs": 2080,
-      "panelType": "newapi",
-      "rateTier": "L3_status_api",
-      "rateTierLabel": "官网读取",
-      "rmbPerUsd": 6.692,
-      "hasAutoPricing": true,
-      "autoModelCount": 279,
-      "keyVerified": false,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "多模态",
-        "按量计费",
-        "DeepSeek"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 3.9,
-        "officialMultiplier": 0.39,
-        "officialMultiplierText": "0.39x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.39,
-            "discountFold": 3.9
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.48,
-            "discountFold": 4.8
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.32,
-            "discountFold": 3.2
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 1.13,
-            "discountFold": 11.3
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.97,
-            "discountFold": 9.7
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 40,
-      "domain": "ocgrouter.com",
-      "name": "ocgRouter",
-      "siteUrl": "https://www.aiapipk.com/site/ocgrouter.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/ocgrouter.com.svg",
-      "status": "online",
-      "latencyMs": 2440,
-      "panelType": "newapi",
-      "rateTier": "L3_description",
-      "rateTierLabel": "简介标注",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 360,
-      "keyVerified": false,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "DeepSeek",
-        "Grok",
-        "国产模型"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 2.4,
-        "officialMultiplier": 0.24,
-        "officialMultiplierText": "0.24x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.24,
-            "discountFold": 2.4
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.53,
-            "discountFold": 5.3
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
+            "modelLabel": "GLM-4.5",
             "officialMultiplier": 0.14,
             "discountFold": 1.4
           }
@@ -2450,75 +2422,12 @@
     },
     {
       "rank": 41,
-      "domain": "anytoken.us.ci",
-      "name": "Anytoken",
-      "siteUrl": "https://www.aiapipk.com/site/anytoken.us.ci/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/anytoken.us.ci.svg",
-      "status": "online",
-      "latencyMs": 1435,
-      "panelType": "newapi",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
-      "hasAutoPricing": true,
-      "autoModelCount": 61,
-      "keyVerified": false,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "DeepSeek",
-        "国产模型",
-        "Grok"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.9,
-        "officialMultiplier": 0.09,
-        "officialMultiplierText": "0.09x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.09,
-            "discountFold": 0.9
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.16,
-            "discountFold": 1.6
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 1.05,
-            "discountFold": 10.5
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 0.4,
-            "discountFold": 4
-          }
-        ]
-      },
-      "probe": null
-    },
-    {
-      "rank": 42,
       "domain": "9527code.com",
       "name": "9527code",
       "siteUrl": "https://www.aiapipk.com/site/9527code.com/",
       "badgeUrl": "https://www.aiapipk.com/api/badge/9527code.com.svg",
       "status": "online",
-      "latencyMs": 5510,
+      "latencyMs": 4140,
       "panelType": "newapi",
       "rateTier": "L3_description",
       "rateTierLabel": "简介标注",
@@ -2575,172 +2484,142 @@
       "probe": null
     },
     {
-      "rank": 43,
-      "domain": "aigcbest.top",
-      "name": "钱多多",
-      "siteUrl": "https://www.aiapipk.com/site/aigcbest.top/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/aigcbest.top.svg",
+      "rank": 42,
+      "domain": "aigc-token.com",
+      "name": "AIGC Token",
+      "siteUrl": "https://www.aiapipk.com/site/aigc-token.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/aigc-token.com.svg",
       "status": "online",
-      "latencyMs": 2420,
+      "latencyMs": 2778,
       "panelType": "newapi",
-      "rateTier": "L3_status_api",
-      "rateTierLabel": "官网读取",
-      "rmbPerUsd": 3.5,
+      "rateTier": "L3_description",
+      "rateTierLabel": "简介标注",
+      "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 914,
+      "autoModelCount": 362,
       "keyVerified": false,
       "tags": [
-        "国产模型",
         "OpenAI / GPT",
+        "支持发票",
+        "国产模型",
         "Claude",
         "DeepSeek",
-        "Gemini",
-        "多模态"
+        "Grok"
       ],
       "frontier": {
-        "primaryModel": "Grok 4.20",
-        "discountFold": 3.1,
-        "officialMultiplier": 0.31,
-        "officialMultiplierText": "0.31x",
+        "primaryModel": "GPT-6.3 Astra",
+        "discountFold": 1.5,
+        "officialMultiplier": 0.15,
+        "officialMultiplierText": "0.15x",
         "familyHighlights": [
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.15,
+            "discountFold": 1.5
+          },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.67,
-            "discountFold": 6.7
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.31,
-            "discountFold": 3.1
-          },
-          {
-            "family": "zhipu",
-            "modelLabel": "GLM-5.2",
-            "officialMultiplier": 7.16,
-            "discountFold": 71.6
-          },
-          {
-            "family": "qwen",
-            "modelLabel": "Qwen4-Max",
-            "officialMultiplier": 5.91,
-            "discountFold": 59.1
-          },
-          {
-            "family": "kimi",
-            "modelLabel": "K3+",
-            "officialMultiplier": 3.48,
-            "discountFold": 34.8
+            "officialMultiplier": 5.09,
+            "discountFold": 50.9
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 44,
-      "domain": "qfgapi.com",
-      "name": "清风阁API",
-      "siteUrl": "https://www.aiapipk.com/site/qfgapi.com/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/qfgapi.com.svg",
+      "rank": 43,
+      "domain": "ai.711ev.com",
+      "name": "711EV API",
+      "siteUrl": "https://www.aiapipk.com/site/ai.711ev.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/ai.711ev.com.svg",
       "status": "online",
-      "latencyMs": 2165,
+      "latencyMs": 1505,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 79,
+      "autoModelCount": 60,
       "keyVerified": true,
       "tags": [
-        "支持发票",
-        "Grok",
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
         "DeepSeek",
         "国产模型",
-        "OpenAI / GPT",
-        "Gemini"
+        "Grok"
       ],
       "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 1,
-        "officialMultiplier": 0.1,
-        "officialMultiplierText": "0.10x",
+        "primaryModel": "GPT-6.3 Astra",
+        "discountFold": 0.5,
+        "officialMultiplier": 0.05,
+        "officialMultiplierText": "0.05x",
         "familyHighlights": [
           {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.1,
-            "discountFold": 1
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.05,
+            "discountFold": 0.5
           },
           {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.36,
-            "discountFold": 3.6
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.20",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
-          },
-          {
-            "family": "qwen",
-            "modelLabel": "Qwen4-Max",
-            "officialMultiplier": 0.18,
-            "discountFold": 1.8
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 0.68,
+            "discountFold": 6.8
           },
           {
             "family": "kimi",
             "modelLabel": "K3+",
-            "officialMultiplier": 0.5,
-            "discountFold": 5
+            "officialMultiplier": 0.39,
+            "discountFold": 3.9
           }
         ]
       },
       "probe": {
-        "activeModels": 1,
+        "activeModels": 3,
         "availability24h": 80,
-        "avgTtftMs": 172689,
-        "avgTps": 4175.2,
+        "avgTtftMs": 3552,
+        "avgTps": 38.3,
         "bestVerdict": "error",
         "bestVerdictLabel": "服务异常"
       }
     },
     {
-      "rank": 45,
-      "domain": "vibeloop.cc",
-      "name": "loop AI",
-      "siteUrl": "https://www.aiapipk.com/site/vibeloop.cc/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/vibeloop.cc.svg",
+      "rank": 44,
+      "domain": "xlbai.81ai.xyz",
+      "name": "蟹老板API",
+      "siteUrl": "https://www.aiapipk.com/site/xlbai.81ai.xyz/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/xlbai.81ai.xyz.svg",
       "status": "online",
-      "latencyMs": 1483,
+      "latencyMs": 1957,
       "panelType": "sub2api",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 60,
+      "autoModelCount": 75,
       "keyVerified": false,
       "tags": [
+        "Claude",
         "OpenAI / GPT",
-        "多模态",
-        "Grok",
         "Gemini",
         "DeepSeek",
-        "Claude"
+        "国产模型",
+        "Grok"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 1.5,
-        "officialMultiplier": 0.15,
-        "officialMultiplierText": "0.15x",
+        "discountFold": 0.6,
+        "officialMultiplier": 0.06,
+        "officialMultiplierText": "0.06x",
         "familyHighlights": [
           {
             "family": "claude",
             "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.15,
-            "discountFold": 1.5
+            "officialMultiplier": 0.06,
+            "discountFold": 0.6
           },
           {
             "family": "gpt",
@@ -2750,21 +2629,84 @@
           },
           {
             "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.21,
-            "discountFold": 2.1
+            "modelLabel": "4 Argon",
+            "officialMultiplier": 0.05,
+            "discountFold": 0.5
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.68,
-            "discountFold": 6.8
+            "officialMultiplier": 0.21,
+            "discountFold": 2.1
           },
           {
             "family": "grok",
             "modelLabel": "4.7",
-            "officialMultiplier": 0.08,
-            "discountFold": 0.8
+            "officialMultiplier": 0.39,
+            "discountFold": 3.9
+          }
+        ]
+      },
+      "probe": null
+    },
+    {
+      "rank": 45,
+      "domain": "tuoyuanai.cn",
+      "name": "拓元 AI",
+      "siteUrl": "https://www.aiapipk.com/site/tuoyuanai.cn/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/tuoyuanai.cn.svg",
+      "status": "online",
+      "latencyMs": 2919,
+      "panelType": "newapi",
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
+      "hasAutoPricing": true,
+      "autoModelCount": 118,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "DeepSeek",
+        "多模态",
+        "国产模型"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 2.2,
+        "officialMultiplier": 0.22,
+        "officialMultiplierText": "0.22x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.22,
+            "discountFold": 2.2
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.1,
+            "discountFold": 1
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.51,
+            "discountFold": 5.1
+          },
+          {
+            "family": "zhipu",
+            "modelLabel": "GLM-5.3+",
+            "officialMultiplier": 0.51,
+            "discountFold": 5.1
           }
         ]
       },
@@ -2772,195 +2714,195 @@
     },
     {
       "rank": 46,
-      "domain": "iliu.ai",
-      "name": "心流api",
-      "siteUrl": "https://www.aiapipk.com/site/iliu.ai/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/iliu.ai.svg",
+      "domain": "ciyuan1688.ai",
+      "name": "词元1688",
+      "siteUrl": "https://www.aiapipk.com/site/ciyuan1688.ai/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/ciyuan1688.ai.svg",
       "status": "online",
-      "latencyMs": 3096,
+      "latencyMs": 1961,
       "panelType": "newapi",
-      "rateTier": "L3_description",
-      "rateTierLabel": "简介标注",
-      "rmbPerUsd": 0.5,
+      "rateTier": "L2_submitted",
+      "rateTierLabel": "站长填报",
+      "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 461,
-      "keyVerified": false,
+      "autoModelCount": 80,
+      "keyVerified": true,
       "tags": [
+        "Claude",
         "OpenAI / GPT",
-        "编程专线",
-        "多模态",
-        "支持发票",
         "Gemini",
-        "国产模型"
+        "DeepSeek",
+        "国产模型",
+        "多模态"
       ],
       "frontier": {
-        "primaryModel": "Gemini 4 Carbon",
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
         "discountFold": 1.5,
         "officialMultiplier": 0.15,
         "officialMultiplierText": "0.15x",
         "familyHighlights": [
           {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
             "officialMultiplier": 0.15,
             "discountFold": 1.5
           },
           {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.27,
-            "discountFold": 2.7
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
             "officialMultiplier": 0.07,
             "discountFold": 0.7
           },
           {
             "family": "zhipu",
             "modelLabel": "GLM-5.3+",
-            "officialMultiplier": 0.85,
-            "discountFold": 8.5
+            "officialMultiplier": 1.69,
+            "discountFold": 16.9
           },
           {
             "family": "qwen",
             "modelLabel": "Qwen4-Max",
-            "officialMultiplier": 0.84,
-            "discountFold": 8.4
+            "officialMultiplier": 1.05,
+            "discountFold": 10.5
+          },
+          {
+            "family": "kimi",
+            "modelLabel": "K3+",
+            "officialMultiplier": 0.97,
+            "discountFold": 9.7
+          }
+        ]
+      },
+      "probe": {
+        "activeModels": 4,
+        "availability24h": 100,
+        "avgTtftMs": 3191,
+        "avgTps": 47.4,
+        "bestVerdict": "review",
+        "bestVerdictLabel": "专项疑点待复核"
+      }
+    },
+    {
+      "rank": 47,
+      "domain": "plusapi.cn",
+      "name": "千流 API",
+      "siteUrl": "https://www.aiapipk.com/site/plusapi.cn/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/plusapi.cn.svg",
+      "status": "online",
+      "latencyMs": 2466,
+      "panelType": "newapi",
+      "rateTier": "L3_status_api",
+      "rateTierLabel": "官网读取",
+      "rmbPerUsd": 6.692,
+      "hasAutoPricing": true,
+      "autoModelCount": 279,
+      "keyVerified": false,
+      "tags": [
+        "Claude",
+        "OpenAI / GPT",
+        "Gemini",
+        "DeepSeek",
+        "编程专线",
+        "按量计费"
+      ],
+      "frontier": {
+        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
+        "discountFold": 3.5,
+        "officialMultiplier": 0.35,
+        "officialMultiplierText": "0.35x",
+        "familyHighlights": [
+          {
+            "family": "claude",
+            "modelLabel": "Opus 5.5 / Fable",
+            "officialMultiplier": 0.35,
+            "discountFold": 3.5
+          },
+          {
+            "family": "gpt",
+            "modelLabel": "GPT-6.3 Astra",
+            "officialMultiplier": 0.53,
+            "discountFold": 5.3
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.45,
+            "discountFold": 4.5
+          },
+          {
+            "family": "deepseek",
+            "modelLabel": "V4.1",
+            "officialMultiplier": 0.61,
+            "discountFold": 6.1
+          },
+          {
+            "family": "grok",
+            "modelLabel": "4.7",
+            "officialMultiplier": 0.53,
+            "discountFold": 5.3
           }
         ]
       },
       "probe": null
     },
     {
-      "rank": 47,
-      "domain": "flyrouter.ai",
-      "name": "FlyRouter",
-      "siteUrl": "https://www.aiapipk.com/site/flyrouter.ai/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/flyrouter.ai.svg",
-      "status": "online",
-      "latencyMs": 1715,
-      "panelType": "newapi",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 6.8,
-      "hasAutoPricing": true,
-      "autoModelCount": 74,
-      "keyVerified": true,
-      "tags": [
-        "Claude",
-        "OpenAI / GPT",
-        "Gemini",
-        "Grok",
-        "DeepSeek",
-        "国产模型"
-      ],
-      "frontier": {
-        "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 2.5,
-        "officialMultiplier": 0.25,
-        "officialMultiplierText": "0.25x",
-        "familyHighlights": [
-          {
-            "family": "claude",
-            "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.25,
-            "discountFold": 2.5
-          },
-          {
-            "family": "gpt",
-            "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.18,
-            "discountFold": 1.8
-          },
-          {
-            "family": "gemini",
-            "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.25,
-            "discountFold": 2.5
-          },
-          {
-            "family": "deepseek",
-            "modelLabel": "V4.1",
-            "officialMultiplier": 0.81,
-            "discountFold": 8.1
-          },
-          {
-            "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.16,
-            "discountFold": 1.6
-          }
-        ]
-      },
-      "probe": {
-        "activeModels": 1,
-        "availability24h": 80,
-        "avgTtftMs": 6748,
-        "avgTps": 53.9,
-        "bestVerdict": "error",
-        "bestVerdictLabel": "服务异常"
-      }
-    },
-    {
       "rank": 48,
-      "domain": "otterapi.top",
-      "name": "OtterAPI",
-      "siteUrl": "https://www.aiapipk.com/site/otterapi.top/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/otterapi.top.svg",
+      "domain": "api.kuai.host",
+      "name": "酷爱api",
+      "siteUrl": "https://www.aiapipk.com/site/api.kuai.host/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/api.kuai.host.svg",
       "status": "online",
-      "latencyMs": 1432,
+      "latencyMs": 2427,
       "panelType": "newapi",
-      "rateTier": "L2_submitted",
-      "rateTierLabel": "站长填报",
-      "rmbPerUsd": 1,
+      "rateTier": "L3_status_api",
+      "rateTierLabel": "官网读取",
+      "rmbPerUsd": 6.692,
       "hasAutoPricing": true,
-      "autoModelCount": 48,
+      "autoModelCount": 279,
       "keyVerified": false,
       "tags": [
         "Claude",
         "OpenAI / GPT",
         "Gemini",
-        "按量计费",
+        "多模态",
         "DeepSeek",
-        "多模态"
+        "国产模型"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.5,
-        "officialMultiplier": 0.05,
-        "officialMultiplierText": "0.05x",
+        "discountFold": 3.7,
+        "officialMultiplier": 0.37,
+        "officialMultiplierText": "0.37x",
         "familyHighlights": [
           {
             "family": "claude",
             "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
+            "officialMultiplier": 0.37,
+            "discountFold": 3.7
           },
           {
             "family": "gpt",
             "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
+            "officialMultiplier": 0.55,
+            "discountFold": 5.5
           },
           {
             "family": "gemini",
             "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
+            "officialMultiplier": 0.47,
+            "discountFold": 4.7
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.21,
-            "discountFold": 2.1
+            "officialMultiplier": 0.64,
+            "discountFold": 6.4
           },
           {
             "family": "grok",
             "modelLabel": "4.7",
-            "officialMultiplier": 0.03,
-            "discountFold": 0.3
+            "officialMultiplier": 0.55,
+            "discountFold": 5.5
           }
         ]
       },
@@ -2968,26 +2910,26 @@
     },
     {
       "rank": 49,
-      "domain": "hziai.cc",
-      "name": "HZ AI",
-      "siteUrl": "https://www.aiapipk.com/site/hziai.cc/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/hziai.cc.svg",
+      "domain": "weipangai.com",
+      "name": "WeiPang",
+      "siteUrl": "https://www.aiapipk.com/site/weipangai.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/weipangai.com.svg",
       "status": "online",
-      "latencyMs": 1736,
+      "latencyMs": 2402,
       "panelType": "sub2api",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 55,
-      "keyVerified": false,
+      "autoModelCount": 82,
+      "keyVerified": true,
       "tags": [
         "Claude",
         "OpenAI / GPT",
+        "Gemini",
         "DeepSeek",
         "编程专线",
-        "国产模型",
-        "Grok"
+        "多模态"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
@@ -3004,26 +2946,26 @@
           {
             "family": "gpt",
             "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.04,
-            "discountFold": 0.4
+            "officialMultiplier": 0.06,
+            "discountFold": 0.6
           },
           {
             "family": "gemini",
             "modelLabel": "4 Carbon",
-            "officialMultiplier": 0.13,
-            "discountFold": 1.3
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 0.14,
-            "discountFold": 1.4
+            "officialMultiplier": 0.02,
+            "discountFold": 0.2
           },
           {
             "family": "grok",
-            "modelLabel": "4.7",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
+            "modelLabel": "4.20",
+            "officialMultiplier": 0.01,
+            "discountFold": 0.1
           }
         ]
       },
@@ -3031,135 +2973,109 @@
     },
     {
       "rank": 50,
-      "domain": "corecode.live",
-      "name": "CoreCode",
-      "siteUrl": "https://www.aiapipk.com/site/corecode.live/",
-      "badgeUrl": "https://www.aiapipk.com/api/badge/corecode.live.svg",
+      "domain": "neonfluxai.com",
+      "name": "NeonFluxai",
+      "siteUrl": "https://www.aiapipk.com/site/neonfluxai.com/",
+      "badgeUrl": "https://www.aiapipk.com/api/badge/neonfluxai.com.svg",
       "status": "online",
-      "latencyMs": 1797,
+      "latencyMs": 1827,
       "panelType": "newapi",
       "rateTier": "L2_submitted",
       "rateTierLabel": "站长填报",
       "rmbPerUsd": 1,
       "hasAutoPricing": true,
-      "autoModelCount": 56,
-      "keyVerified": false,
+      "autoModelCount": 59,
+      "keyVerified": true,
       "tags": [
-        "Claude",
-        "OpenAI / GPT",
         "DeepSeek",
-        "编程专线",
-        "多模态",
-        "Grok"
+        "国产模型",
+        "OpenAI / GPT",
+        "Claude",
+        "Grok",
+        "Gemini"
       ],
       "frontier": {
         "primaryModel": "Claude Opus 5.5 / Fable 5.2",
-        "discountFold": 0.5,
-        "officialMultiplier": 0.05,
-        "officialMultiplierText": "0.05x",
+        "discountFold": 0.4,
+        "officialMultiplier": 0.04,
+        "officialMultiplierText": "0.04x",
         "familyHighlights": [
           {
             "family": "claude",
             "modelLabel": "Opus 5.5 / Fable",
-            "officialMultiplier": 0.05,
-            "discountFold": 0.5
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
           },
           {
             "family": "gpt",
             "modelLabel": "GPT-6.3 Astra",
-            "officialMultiplier": 0.1,
-            "discountFold": 1
+            "officialMultiplier": 0.02,
+            "discountFold": 0.2
+          },
+          {
+            "family": "gemini",
+            "modelLabel": "4 Carbon",
+            "officialMultiplier": 0.03,
+            "discountFold": 0.3
           },
           {
             "family": "deepseek",
             "modelLabel": "V4.1",
-            "officialMultiplier": 1.19,
-            "discountFold": 11.9
+            "officialMultiplier": 0.04,
+            "discountFold": 0.4
           },
           {
             "family": "grok",
             "modelLabel": "4.7",
-            "officialMultiplier": 0.18,
-            "discountFold": 1.8
+            "officialMultiplier": 0.009,
+            "discountFold": 0.09
           }
         ]
       },
-      "probe": null
+      "probe": {
+        "activeModels": 1,
+        "availability24h": 80,
+        "avgTtftMs": 3312,
+        "avgTps": 174.2,
+        "bestVerdict": "fluctuating",
+        "bestVerdictLabel": "抽测有异常"
+      }
     }
   ],
   "recentChanges": [
     {
-      "id": 8505,
-      "detectedAt": "2026-12-16T10:33:28.837Z",
-      "domain": "vibeloop.cc",
-      "siteUrl": "https://www.aiapipk.com/site/vibeloop.cc/",
-      "groupName": "ChatGPT-Pro【企业】",
-      "modelName": "gpt-6-sol",
-      "eventType": "model_price_up",
-      "eventTypeLabel": "模型涨价",
-      "oldValue": "$0.7/1M",
-      "newValue": "$0.8/1M",
-      "deltaPct": 14.3
-    },
-    {
-      "id": 8504,
-      "detectedAt": "2026-12-16T10:33:28.837Z",
-      "domain": "vibeloop.cc",
-      "siteUrl": "https://www.aiapipk.com/site/vibeloop.cc/",
-      "groupName": "ChatGPT-Pro【企业】",
-      "modelName": "gpt-6-astra",
-      "eventType": "model_price_up",
-      "eventTypeLabel": "模型涨价",
-      "oldValue": "$3.5/1M",
-      "newValue": "$4/1M",
-      "deltaPct": 14.3
-    },
-    {
-      "id": 8503,
-      "detectedAt": "2026-12-16T10:33:28.837Z",
-      "domain": "vibeloop.cc",
-      "siteUrl": "https://www.aiapipk.com/site/vibeloop.cc/",
-      "groupName": "ChatGPT-Pro【企业】",
-      "modelName": "gpt-5.6-terra",
-      "eventType": "model_price_up",
-      "eventTypeLabel": "模型涨价",
-      "oldValue": "$0.7/1M",
-      "newValue": "$0.8/1M",
-      "deltaPct": 14.3
-    },
-    {
-      "id": 8502,
-      "detectedAt": "2026-12-16T10:33:28.837Z",
-      "domain": "vibeloop.cc",
-      "siteUrl": "https://www.aiapipk.com/site/vibeloop.cc/",
-      "groupName": "ChatGPT-Pro【企业】",
-      "modelName": "gpt-5.6-sol",
-      "eventType": "model_price_up",
-      "eventTypeLabel": "模型涨价",
-      "oldValue": "$1.75/1M",
-      "newValue": "$2/1M",
-      "deltaPct": 14.3
-    },
-    {
-      "id": 8501,
-      "detectedAt": "2026-12-16T10:33:28.837Z",
-      "domain": "vibeloop.cc",
-      "siteUrl": "https://www.aiapipk.com/site/vibeloop.cc/",
-      "groupName": "ChatGPT-Pro【企业】",
-      "modelName": "codex-auto-review",
-      "eventType": "model_price_up",
-      "eventTypeLabel": "模型涨价",
-      "oldValue": "$0.07/1M",
-      "newValue": "$0.08/1M",
-      "deltaPct": 14.3
-    },
-    {
-      "id": 8500,
-      "detectedAt": "2026-12-16T10:33:23.369Z",
-      "domain": "tokendos.com",
-      "siteUrl": "https://www.aiapipk.com/site/tokendos.com/",
+      "id": 8867,
+      "detectedAt": "2026-12-17T04:33:50.223Z",
+      "domain": "yzware.com",
+      "siteUrl": "https://www.aiapipk.com/site/yzware.com/",
       "groupName": "全站",
-      "modelName": "deepseek-v4-flash-0731",
+      "modelName": "claude-opus-4-5-20251101",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8866,
+      "detectedAt": "2026-12-17T04:33:29.543Z",
+      "domain": "viseapi.com",
+      "siteUrl": "https://www.aiapipk.com/site/viseapi.com/",
+      "groupName": "default",
+      "modelName": "deepseek-v4.1-flash",
+      "eventType": "model_price_up",
+      "eventTypeLabel": "模型涨价",
+      "oldValue": "$0.8/1M",
+      "newValue": "$1.6/1M",
+      "deltaPct": 100
+    },
+    {
+      "id": 8865,
+      "detectedAt": "2026-12-17T04:33:15.188Z",
+      "domain": "superai.sbs",
+      "siteUrl": "https://www.aiapipk.com/site/superai.sbs/",
+      "groupName": "全站",
+      "modelName": "DeepSeek-V4.1-Flash-1017",
       "eventType": "model_removed",
       "eventTypeLabel": "模型下架",
       "oldValue": "在线",
@@ -3167,116 +3083,12 @@
       "deltaPct": null
     },
     {
-      "id": 8499,
-      "detectedAt": "2026-12-16T10:33:11.893Z",
-      "domain": "shushutoken.com",
-      "siteUrl": "https://www.aiapipk.com/site/shushutoken.com/",
-      "groupName": "全站",
-      "modelName": "claude-sonnet-4-6",
-      "eventType": "model_added",
-      "eventTypeLabel": "新模型上架",
-      "oldValue": "未上架",
-      "newValue": "新上架",
-      "deltaPct": null
-    },
-    {
-      "id": 8498,
-      "detectedAt": "2026-12-16T10:33:02.147Z",
-      "domain": "ramofio.com",
-      "siteUrl": "https://www.aiapipk.com/site/ramofio.com/",
-      "groupName": "Gemini(Vertex)3",
-      "modelName": null,
-      "eventType": "group_ratio_up",
-      "eventTypeLabel": "倍率上调",
-      "oldValue": "0.8x",
-      "newValue": "1.2x",
-      "deltaPct": 50
-    },
-    {
-      "id": 8497,
-      "detectedAt": "2026-12-16T10:33:02.147Z",
-      "domain": "ramofio.com",
-      "siteUrl": "https://www.aiapipk.com/site/ramofio.com/",
-      "groupName": "Gemini(Antigravity)6",
-      "modelName": null,
-      "eventType": "group_ratio_up",
-      "eventTypeLabel": "倍率上调",
-      "oldValue": "0.6x",
-      "newValue": "0.7x",
-      "deltaPct": 16.7
-    },
-    {
-      "id": 8496,
-      "detectedAt": "2026-12-16T10:33:02.147Z",
-      "domain": "ramofio.com",
-      "siteUrl": "https://www.aiapipk.com/site/ramofio.com/",
-      "groupName": "Gemini(Antigravity)5",
-      "modelName": null,
-      "eventType": "group_ratio_up",
-      "eventTypeLabel": "倍率上调",
-      "oldValue": "0.8x",
-      "newValue": "1x",
-      "deltaPct": 25
-    },
-    {
-      "id": 8495,
-      "detectedAt": "2026-12-16T10:33:02.147Z",
-      "domain": "ramofio.com",
-      "siteUrl": "https://www.aiapipk.com/site/ramofio.com/",
-      "groupName": "全站",
-      "modelName": "glm-5.3-flashx",
-      "eventType": "model_added",
-      "eventTypeLabel": "新模型上架",
-      "oldValue": "未上架",
-      "newValue": "新上架",
-      "deltaPct": null
-    },
-    {
-      "id": 8494,
-      "detectedAt": "2026-12-16T10:33:02.147Z",
-      "domain": "ramofio.com",
-      "siteUrl": "https://www.aiapipk.com/site/ramofio.com/",
-      "groupName": "全站",
-      "modelName": "gpt-6.3-astra",
-      "eventType": "model_added",
-      "eventTypeLabel": "新模型上架",
-      "oldValue": "未上架",
-      "newValue": "新上架",
-      "deltaPct": null
-    },
-    {
-      "id": 8493,
-      "detectedAt": "2026-12-16T10:32:58.389Z",
-      "domain": "qfgapi.com",
-      "siteUrl": "https://www.aiapipk.com/site/qfgapi.com/",
-      "groupName": "全站",
-      "modelName": "gpt-5.6-terra",
-      "eventType": "model_added",
-      "eventTypeLabel": "新模型上架",
-      "oldValue": "未上架",
-      "newValue": "新上架",
-      "deltaPct": null
-    },
-    {
-      "id": 8492,
-      "detectedAt": "2026-12-16T10:32:28.089Z",
-      "domain": "nexotoken.net",
-      "siteUrl": "https://www.aiapipk.com/site/nexotoken.net/",
-      "groupName": "国产优选",
-      "modelName": "minimax-m3",
-      "eventType": "cache_ratio_up",
-      "eventTypeLabel": "缓存计费涨价",
-      "oldValue": "缓存读 0.1x",
-      "newValue": "缓存读 0.238x",
-      "deltaPct": 138.1
-    },
-    {
-      "id": 8491,
-      "detectedAt": "2026-12-16T10:32:28.089Z",
+      "id": 8864,
+      "detectedAt": "2026-12-17T04:32:29.403Z",
       "domain": "nexotoken.net",
       "siteUrl": "https://www.aiapipk.com/site/nexotoken.net/",
       "groupName": "全站",
-      "modelName": "kimi-k2.6",
+      "modelName": "kimi-k2.5",
       "eventType": "model_removed",
       "eventTypeLabel": "模型下架",
       "oldValue": "在线",
@@ -3284,12 +3096,12 @@
       "deltaPct": null
     },
     {
-      "id": 8490,
-      "detectedAt": "2026-12-16T10:32:28.089Z",
-      "domain": "nexotoken.net",
-      "siteUrl": "https://www.aiapipk.com/site/nexotoken.net/",
+      "id": 8863,
+      "detectedAt": "2026-12-17T04:32:09.267Z",
+      "domain": "kedaya.ai",
+      "siteUrl": "https://www.aiapipk.com/site/kedaya.ai/",
       "groupName": "全站",
-      "modelName": "minimax-h3-value-720p",
+      "modelName": "gemini-4-hydrogen-sonar",
       "eventType": "model_added",
       "eventTypeLabel": "新模型上架",
       "oldValue": "未上架",
@@ -3297,10 +3109,75 @@
       "deltaPct": null
     },
     {
-      "id": 8489,
-      "detectedAt": "2026-12-16T10:32:27.658Z",
-      "domain": "newapi.dragon3api.com",
-      "siteUrl": "https://www.aiapipk.com/site/newapi.dragon3api.com/",
+      "id": 8862,
+      "detectedAt": "2026-12-17T04:32:09.267Z",
+      "domain": "kedaya.ai",
+      "siteUrl": "https://www.aiapipk.com/site/kedaya.ai/",
+      "groupName": "全站",
+      "modelName": "gemini-4-hydrogen-medium",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8861,
+      "detectedAt": "2026-12-17T04:32:09.267Z",
+      "domain": "kedaya.ai",
+      "siteUrl": "https://www.aiapipk.com/site/kedaya.ai/",
+      "groupName": "全站",
+      "modelName": "gemini-4-hydrogen-low",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8860,
+      "detectedAt": "2026-12-17T04:32:09.267Z",
+      "domain": "kedaya.ai",
+      "siteUrl": "https://www.aiapipk.com/site/kedaya.ai/",
+      "groupName": "全站",
+      "modelName": "gemini-4-hydrogen-high",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8859,
+      "detectedAt": "2026-12-17T04:32:09.267Z",
+      "domain": "kedaya.ai",
+      "siteUrl": "https://www.aiapipk.com/site/kedaya.ai/",
+      "groupName": "全站",
+      "modelName": "gemini-4-carbon-medium",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8857,
+      "detectedAt": "2026-12-17T04:32:02.424Z",
+      "domain": "ikun.love",
+      "siteUrl": "https://www.aiapipk.com/site/ikun.love/",
+      "groupName": "全站",
+      "modelName": "gpt-6",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8856,
+      "detectedAt": "2026-12-17T04:32:02.424Z",
+      "domain": "ikun.love",
+      "siteUrl": "https://www.aiapipk.com/site/ikun.love/",
       "groupName": "全站",
       "modelName": "gpt-5.6-luna",
       "eventType": "model_added",
@@ -3310,12 +3187,12 @@
       "deltaPct": null
     },
     {
-      "id": 8488,
-      "detectedAt": "2026-12-16T10:32:27.658Z",
-      "domain": "newapi.dragon3api.com",
-      "siteUrl": "https://www.aiapipk.com/site/newapi.dragon3api.com/",
+      "id": 8855,
+      "detectedAt": "2026-12-17T04:32:02.424Z",
+      "domain": "ikun.love",
+      "siteUrl": "https://www.aiapipk.com/site/ikun.love/",
       "groupName": "全站",
-      "modelName": "gpt-6.1-terra",
+      "modelName": "gpt-image-1.5",
       "eventType": "model_added",
       "eventTypeLabel": "新模型上架",
       "oldValue": "未上架",
@@ -3323,12 +3200,38 @@
       "deltaPct": null
     },
     {
-      "id": 8487,
-      "detectedAt": "2026-12-16T10:32:23.808Z",
-      "domain": "mzhcloud.com",
-      "siteUrl": "https://www.aiapipk.com/site/mzhcloud.com/",
+      "id": 8854,
+      "detectedAt": "2026-12-17T04:32:02.424Z",
+      "domain": "ikun.love",
+      "siteUrl": "https://www.aiapipk.com/site/ikun.love/",
       "groupName": "全站",
-      "modelName": "deepseek-search",
+      "modelName": "gpt-6-luna",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8853,
+      "detectedAt": "2026-12-17T04:32:02.424Z",
+      "domain": "ikun.love",
+      "siteUrl": "https://www.aiapipk.com/site/ikun.love/",
+      "groupName": "全站",
+      "modelName": "gpt-5.6",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8858,
+      "detectedAt": "2026-12-17T04:32:01.549Z",
+      "domain": "hziai.cc",
+      "siteUrl": "https://www.aiapipk.com/site/hziai.cc/",
+      "groupName": "全站",
+      "modelName": "deepseek-v4.1-flash-1214-fast",
       "eventType": "model_removed",
       "eventTypeLabel": "模型下架",
       "oldValue": "在线",
@@ -3336,64 +3239,64 @@
       "deltaPct": null
     },
     {
-      "id": 8486,
-      "detectedAt": "2026-12-16T10:32:23.808Z",
-      "domain": "mzhcloud.com",
-      "siteUrl": "https://www.aiapipk.com/site/mzhcloud.com/",
-      "groupName": "全站",
-      "modelName": "deepseek-fetch",
-      "eventType": "model_removed",
-      "eventTypeLabel": "模型下架",
-      "oldValue": "在线",
-      "newValue": "已下架",
-      "deltaPct": null
+      "id": 8852,
+      "detectedAt": "2026-12-17T04:31:40.687Z",
+      "domain": "directapi.cn",
+      "siteUrl": "https://www.aiapipk.com/site/directapi.cn/",
+      "groupName": "余额调用 · 五模型",
+      "modelName": "gemini-4-hydrogen",
+      "eventType": "model_price_down",
+      "eventTypeLabel": "模型降价",
+      "oldValue": "$3.45/1M",
+      "newValue": "$1.5/1M",
+      "deltaPct": -56.5
     },
     {
-      "id": 8485,
-      "detectedAt": "2026-12-16T10:32:15.440Z",
-      "domain": "liangxinapi.top",
-      "siteUrl": "https://www.aiapipk.com/site/liangxinapi.top/",
-      "groupName": "不降智codex-pro-ultra-fast",
-      "modelName": null,
-      "eventType": "group_ratio_down",
-      "eventTypeLabel": "倍率下调",
-      "oldValue": "0.4x",
-      "newValue": "0.3x",
-      "deltaPct": -25
-    },
-    {
-      "id": 8484,
-      "detectedAt": "2026-12-16T10:32:15.440Z",
-      "domain": "liangxinapi.top",
-      "siteUrl": "https://www.aiapipk.com/site/liangxinapi.top/",
-      "groupName": "codex-pro-max",
-      "modelName": null,
-      "eventType": "group_ratio_down",
-      "eventTypeLabel": "倍率下调",
-      "oldValue": "0.3x",
-      "newValue": "0.24x",
-      "deltaPct": -20
-    },
-    {
-      "id": 8483,
-      "detectedAt": "2026-12-16T10:32:15.440Z",
-      "domain": "liangxinapi.top",
-      "siteUrl": "https://www.aiapipk.com/site/liangxinapi.top/",
-      "groupName": "codex-pro",
-      "modelName": null,
-      "eventType": "group_ratio_down",
-      "eventTypeLabel": "倍率下调",
-      "oldValue": "0.14x",
-      "newValue": "0.12x",
-      "deltaPct": -14.3
-    },
-    {
-      "id": 8482,
-      "detectedAt": "2026-12-16T10:32:11.954Z",
-      "domain": "kuaipao.ai",
-      "siteUrl": "https://www.aiapipk.com/site/kuaipao.ai/",
-      "groupName": "全站",
+      "id": 8851,
+      "detectedAt": "2026-12-17T04:31:40.687Z",
+      "domain": "directapi.cn",
+      "siteUrl": "https://www.aiapipk.com/site/directapi.cn/",
+      "groupName": "余额调用 · 五模型",
       "modelName": "gemini-4-carbon",
+      "eventType": "model_price_down",
+      "eventTypeLabel": "模型降价",
+      "oldValue": "$9.2/1M",
+      "newValue": "$4/1M",
+      "deltaPct": -56.5
+    },
+    {
+      "id": 8850,
+      "detectedAt": "2026-12-17T04:31:40.687Z",
+      "domain": "directapi.cn",
+      "siteUrl": "https://www.aiapipk.com/site/directapi.cn/",
+      "groupName": "余额调用 · 五模型",
+      "modelName": "gemini-4-neon",
+      "eventType": "model_price_down",
+      "eventTypeLabel": "模型降价",
+      "oldValue": "$6.9/1M",
+      "newValue": "$3/1M",
+      "deltaPct": -56.5
+    },
+    {
+      "id": 8849,
+      "detectedAt": "2026-12-17T04:31:40.687Z",
+      "domain": "directapi.cn",
+      "siteUrl": "https://www.aiapipk.com/site/directapi.cn/",
+      "groupName": "余额调用 · 五模型",
+      "modelName": "gemini-4-carbon-high",
+      "eventType": "model_price_up",
+      "eventTypeLabel": "模型涨价",
+      "oldValue": "$2/1M",
+      "newValue": "$4/1M",
+      "deltaPct": 100
+    },
+    {
+      "id": 8848,
+      "detectedAt": "2026-12-17T04:31:26.806Z",
+      "domain": "code28.ccwu.cc",
+      "siteUrl": "https://www.aiapipk.com/site/code28.ccwu.cc/",
+      "groupName": "全站",
+      "modelName": "minimax-m3",
       "eventType": "model_added",
       "eventTypeLabel": "新模型上架",
       "oldValue": "未上架",
@@ -3401,12 +3304,12 @@
       "deltaPct": null
     },
     {
-      "id": 8481,
-      "detectedAt": "2026-12-16T10:32:07.605Z",
-      "domain": "kapibala.asia",
-      "siteUrl": "https://www.aiapipk.com/site/kapibala.asia/",
+      "id": 8847,
+      "detectedAt": "2026-12-17T04:31:26.806Z",
+      "domain": "code28.ccwu.cc",
+      "siteUrl": "https://www.aiapipk.com/site/code28.ccwu.cc/",
       "groupName": "全站",
-      "modelName": "claude-fable-5-1",
+      "modelName": "minimax-m4",
       "eventType": "model_added",
       "eventTypeLabel": "新模型上架",
       "oldValue": "未上架",
@@ -3414,12 +3317,12 @@
       "deltaPct": null
     },
     {
-      "id": 8480,
-      "detectedAt": "2026-12-16T10:32:07.605Z",
-      "domain": "kapibala.asia",
-      "siteUrl": "https://www.aiapipk.com/site/kapibala.asia/",
+      "id": 8846,
+      "detectedAt": "2026-12-17T04:31:24.468Z",
+      "domain": "cocoapi.top",
+      "siteUrl": "https://www.aiapipk.com/site/cocoapi.top/",
       "groupName": "全站",
-      "modelName": "claude-fable-5-2",
+      "modelName": "claude-opus-4.8",
       "eventType": "model_added",
       "eventTypeLabel": "新模型上架",
       "oldValue": "未上架",
@@ -3427,12 +3330,12 @@
       "deltaPct": null
     },
     {
-      "id": 8479,
-      "detectedAt": "2026-12-16T10:32:07.605Z",
-      "domain": "kapibala.asia",
-      "siteUrl": "https://www.aiapipk.com/site/kapibala.asia/",
+      "id": 8845,
+      "detectedAt": "2026-12-17T04:31:22.515Z",
+      "domain": "cnapi.kksj.org",
+      "siteUrl": "https://www.aiapipk.com/site/cnapi.kksj.org/",
       "groupName": "全站",
-      "modelName": "claude-fable-5",
+      "modelName": "gpt-5.3-chat",
       "eventType": "model_added",
       "eventTypeLabel": "新模型上架",
       "oldValue": "未上架",
@@ -3440,38 +3343,90 @@
       "deltaPct": null
     },
     {
-      "id": 8478,
-      "detectedAt": "2026-12-16T10:32:05.331Z",
-      "domain": "itkk.lol",
-      "siteUrl": "https://www.aiapipk.com/site/itkk.lol/",
-      "groupName": "全站",
-      "modelName": "gemini-3.1-flash-lite",
-      "eventType": "model_removed",
-      "eventTypeLabel": "模型下架",
-      "oldValue": "在线",
-      "newValue": "已下架",
-      "deltaPct": null
-    },
-    {
-      "id": 8477,
-      "detectedAt": "2026-12-16T10:32:05.331Z",
-      "domain": "itkk.lol",
-      "siteUrl": "https://www.aiapipk.com/site/itkk.lol/",
-      "groupName": "全站",
-      "modelName": "as/gemini-4-argon",
-      "eventType": "model_removed",
-      "eventTypeLabel": "模型下架",
-      "oldValue": "在线",
-      "newValue": "已下架",
-      "deltaPct": null
-    },
-    {
-      "id": 8476,
-      "detectedAt": "2026-12-16T10:32:05.331Z",
-      "domain": "itkk.lol",
-      "siteUrl": "https://www.aiapipk.com/site/itkk.lol/",
+      "id": 8844,
+      "detectedAt": "2026-12-17T04:31:22.515Z",
+      "domain": "cnapi.kksj.org",
+      "siteUrl": "https://www.aiapipk.com/site/cnapi.kksj.org/",
       "groupName": "全站",
       "modelName": "gemini-4-argon",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8843,
+      "detectedAt": "2026-12-17T04:31:22.515Z",
+      "domain": "cnapi.kksj.org",
+      "siteUrl": "https://www.aiapipk.com/site/cnapi.kksj.org/",
+      "groupName": "全站",
+      "modelName": "o1-mini-all",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8842,
+      "detectedAt": "2026-12-17T04:31:22.515Z",
+      "domain": "cnapi.kksj.org",
+      "siteUrl": "https://www.aiapipk.com/site/cnapi.kksj.org/",
+      "groupName": "全站",
+      "modelName": "gpt-4o-2024-11-20",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8841,
+      "detectedAt": "2026-12-17T04:31:22.515Z",
+      "domain": "cnapi.kksj.org",
+      "siteUrl": "https://www.aiapipk.com/site/cnapi.kksj.org/",
+      "groupName": "全站",
+      "modelName": "gpt-4-32k-0314",
+      "eventType": "model_added",
+      "eventTypeLabel": "新模型上架",
+      "oldValue": "未上架",
+      "newValue": "新上架",
+      "deltaPct": null
+    },
+    {
+      "id": 8840,
+      "detectedAt": "2026-12-17T04:31:04.827Z",
+      "domain": "arcaiapi.com",
+      "siteUrl": "https://www.aiapipk.com/site/arcaiapi.com/",
+      "groupName": "Claude Kiro 稳定",
+      "modelName": "claude-opus-4-20250514",
+      "eventType": "model_price_up",
+      "eventTypeLabel": "模型涨价",
+      "oldValue": "$0.3/1M",
+      "newValue": "$0.9/1M",
+      "deltaPct": 200
+    },
+    {
+      "id": 8839,
+      "detectedAt": "2026-12-17T04:31:04.827Z",
+      "domain": "arcaiapi.com",
+      "siteUrl": "https://www.aiapipk.com/site/arcaiapi.com/",
+      "groupName": "Claude Kiro 稳定",
+      "modelName": "claude-opus-4-1-20250805",
+      "eventType": "model_price_up",
+      "eventTypeLabel": "模型涨价",
+      "oldValue": "$0.3/1M",
+      "newValue": "$0.9/1M",
+      "deltaPct": 200
+    },
+    {
+      "id": 8838,
+      "detectedAt": "2026-12-17T04:31:04.827Z",
+      "domain": "arcaiapi.com",
+      "siteUrl": "https://www.aiapipk.com/site/arcaiapi.com/",
+      "groupName": "全站",
+      "modelName": "gemini-3-flash",
       "eventType": "model_removed",
       "eventTypeLabel": "模型下架",
       "oldValue": "在线",
